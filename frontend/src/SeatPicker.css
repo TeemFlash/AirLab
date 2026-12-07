@@ -1,0 +1,124 @@
+dialog.seat-dialog { width: min(1240px,calc(100% - 24px)); max-height: 94svh; }
+.seat-dialog .modal { padding: 48px 28px 24px; }
+.seat-experience { --seat-blue: #315d7c; --seat-copper: #b04f35; }
+.seat-heading { display: flex; align-items: end; justify-content: space-between; gap: 20px; }
+.seat-heading .eyebrow { color: var(--muted); font-size: 10px; margin-bottom: 12px; }
+.seat-heading h2 { font-size: clamp(26px,3.5vw,42px); letter-spacing: -.045em; margin-bottom: 0; }
+.seat-view-toggle { display: flex; padding: 4px; background: var(--field-bg); border: 1px solid var(--glass-border); border-radius: 999px; }
+.seat-view-toggle button { min-height: 36px; padding: 6px 18px; border-radius: 999px; font-size: 12px; }
+.seat-view-toggle button[aria-pressed=true] { background: var(--ink); color: var(--bg); }
+.aircraft-stage { position: relative; background: #e5e9ef; border: 1px solid var(--glass-border); border-radius: 24px; margin: 24px 0; overflow: hidden; }
+.aircraft-model { position: absolute; top: 16px; left: 18px; display: grid; gap: 5px; z-index: 1; padding: 12px 16px; border-radius: 18px; color: #18364d; background: rgba(255,255,255,.78); border: 1px solid rgba(255,255,255,.85); }
+.aircraft-model>span { font-size: 11px; letter-spacing: .14em; color: #496072; }
+.aircraft-model strong { font-size: 18px; font-weight: 600; }
+.aircraft-model small { color: #496072; }
+.aircraft-specs { display: flex; align-items: center; gap: 26px; padding: 0 24px 18px; font-size: 11px; color: #496072; }
+.aircraft-specs span { display: flex; gap: 10px; }
+.aircraft-specs b { color: #18364d; font-weight: 550; }
+.aircraft-specs a { margin-left: auto; min-height: 24px; display: inline-flex; align-items: center; }
+.seat-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: start; }
+.seat-map-panel,.seat-detail-panel { border: 1px solid var(--glass-border); border-radius: 24px; background: var(--field-bg); overflow: hidden; }
+.seat-map-heading { display: flex; justify-content: space-between; align-items: center; padding: 20px 20px 14px; }
+.seat-map-heading h3 { font-size: 18px; font-weight: 600; }
+.seat-map-heading>span { font-size: 11px; color: var(--muted); }
+.seat-legend { display: flex; flex-wrap: wrap; gap: 10px 15px; padding: 0 20px 16px; font-size: 10px; color: var(--muted); border-bottom: 1px solid var(--line); }
+.seat-legend span { display: inline-flex; align-items: center; gap: 5px; }
+.seat-legend i { width: 10px; height: 10px; border: 1px solid #758d9f; border-radius: 3px; background: #294359; }
+.seat-legend .taken { background: #a7b0b9; }
+.seat-legend .chosen { background: #b04f35; }
+.seat-legend .exit { background: #f2dfc7; border-color: #967046; }
+.cabin-scroll { max-height: 520px; overflow-y: auto; overscroll-behavior: contain; padding: 0 30px 20px; scrollbar-width: none;  }
+.cabin-floor { width: min(100%,350px); margin: 16px auto 0; background: linear-gradient(90deg,#cbd2d8 0%,#fff 5%,#f5f5f2 44%,#d9dee0 44%,#e7eaeb 56%,#f5f5f2 56%,#fff 95%,#cbd2d8 100%); padding: 0 17px; border-radius: 130px 130px 70px 70px; border: 1px solid #bac4cb; color: #2d485f; box-shadow: 8px 12px 22px #203d5115,inset 3px 0 0 #fff,inset -3px 0 0 #fff; }
+.cabin-nose { height: 78px; display: grid; align-content: center; justify-items: center; gap: 7px; font-size: 8px; letter-spacing: .2em; border-bottom: 1px solid #aebecb66; margin-bottom: 16px; }
+.cabin-nose strong { font-size: 16px; letter-spacing: .08em; color: #314b60; font-weight: 500; }
+.cabin-service { display: flex; justify-content: space-between; gap: 20px; padding-bottom: 20px; font-size: 9px; }
+.cabin-service span { padding: 9px 12px; border: 1px solid #c1c8cc; border-radius: 9px; background: linear-gradient(145deg,#fff,#d9dee1); box-shadow: 0 2px 4px #243e5415; }
+.cabin-columns,.cabin-row { display: grid; grid-template-columns: repeat(var(--seat-columns),minmax(0,1fr)) 26px repeat(var(--seat-columns),minmax(0,1fr)); gap: 5px; }
+.cabin-columns { position: sticky; top: 0; z-index: 1; padding: 9px 0; background: #ecefed; text-align: center; font-size: 10px; }
+.cabin-row { position: relative; padding: 5px 0; }
+.cabin-row::before,.cabin-row::after { content: ''; position: absolute; width: 4px; height: 17px; top: 16px; background: #92b7cd; border-radius: 3px; }
+.cabin-row::before { left: -11px; }.cabin-row::after { right: -11px; }
+.cabin-row.wing-row::before,.cabin-row.wing-row::after { box-shadow: 0 0 0 3px #b9ccd8; }
+.cabin-row.exit-row { border-top: 2px dashed #b18a54; padding-top: 34px; margin-top: 10px; }
+.seat-button { position: relative; min-width: 0; min-height: 50px; display: grid; place-items: center; background: url('/seats/seat-top.webp') center/100% 100% no-repeat; border: 0; border-radius: 7px; color: #fff; font-size: 10px; font-weight: 600; padding: 0; transition: transform 150ms var(--ease); isolation: isolate; }
+.seat-button>span { margin-top: -3px; text-shadow: 0 1px 3px #000; z-index: 1; }
+.seat-button.selected { outline: 2px solid #b04f35; outline-offset: 1px; background-color: #f5ddce; box-shadow: 0 0 0 4px #c8754222; }
+.seat-button.selected>span { padding: 3px 4px; border-radius: 4px; background: #a1462d; text-shadow: none; }
+.seat-button.occupied { filter: grayscale(1); opacity: .35; }
+.seat-button:focus-visible { outline: 3px solid #b14b2f; outline-offset: 2px; }
+.exit-row .seat-button:not(.selected):not(.occupied) { border-bottom: 2px solid #a77338; }
+.row-number { align-self: center; text-align: center; font-size: 10px; color: #687c8c; }
+.cabin-service.aft { margin-top: 22px; padding-bottom: 0; gap: 10px; }
+.cabin-tail { font-size: 9px; text-align: center; padding: 30px 0; letter-spacing: .2em; }
+.seat-detail { padding: 22px 24px 8px; min-height: 370px; }
+.selected-seat-title { display: flex; align-items: center; justify-content: space-between; }
+.selected-seat-title>div>span { display: block; font-size: 11px; color: var(--muted); margin-bottom: 6px; }
+.selected-seat-title strong { font-size: 54px; font-weight: 550; letter-spacing: -.05em; line-height: 1; }
+.seat-type-tag { font-size: 11px; padding: 9px 14px; border: 1px solid var(--line); border-radius: 999px; }
+.seat-preview { position: relative; width: 100%; aspect-ratio: 2; margin-top: 20px; border-radius: 16px; overflow: hidden; background: #dae0e5; }
+.seat-preview-caption { font-size: 9px; text-align: center; color: var(--muted); margin: 8px 0 20px; }
+.seat-facts { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; border-block: 1px solid var(--line); padding-block: 14px; }
+.seat-facts dt { color: var(--muted); font-size: 10px; margin-bottom: 6px; }.seat-facts dd { margin: 0; font-size: 12px; font-weight: 550; }
+.seat-conditions { padding-left: 17px; font-size: 12px; color: var(--muted); line-height: 1.6; margin: 16px 0; }.seat-conditions li+li { margin-top: 7px; }.seat-conditions b { color: var(--ink); font-weight: 550; }
+.exit-consent { padding-block: 8px; font-size: 12px; }
+.seat-proceed { border-top: 1px solid var(--line); padding: 18px 24px; display: grid; gap: 12px; }.seat-proceed>span { font-size: 10px; color: var(--muted); }.seat-proceed>p { font-size: 10px; color: var(--muted); line-height: 1.6; }
+.seat-auto { min-height: 36px; font-size: 12px; text-decoration: underline; text-underline-offset: 4px; }
+.seat-note { font-size: 11px; line-height: 1.65; color: var(--muted); margin-top: 18px; }
+.seat-placeholder { text-align: center; padding: 25px 10px 0; }.seat-placeholder-number { font-size: 11px; letter-spacing: .2em; color: var(--muted); }.seat-placeholder h3 { margin: 16px 0 10px; font-size: 24px; font-weight: 550; }.seat-placeholder p { color: var(--muted); font-size: 12px; line-height: 1.6; max-width: 270px; margin: auto; }
+.seat-load { min-height: 250px; display: grid; align-content: center; justify-items: center; gap: 20px; }
+.booking-seat-summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; border-block: 1px solid var(--line); padding: 15px 0; margin-bottom: 20px; font-size: 14px; }.booking-seat-summary button { font-size: 12px; text-decoration: underline; min-height: 36px; }
+@media(hover:hover) and (pointer:fine) { .seat-button:hover:not(:disabled) { transform: translateY(-2px); } }
+@media(max-width:760px) {
+ .seat-dialog .modal { padding: 46px 14px 18px; }.seat-heading { align-items: start; flex-direction: column; gap: 14px; }.seat-heading h2 { font-size: 29px; }.seat-view-toggle button { min-height: 32px; padding-inline: 16px; }
+ .aircraft-stage { margin: 18px 0; border-radius: 18px; }.aircraft-model { top: 10px; left: 10px; gap: 3px; padding: 8px 12px; }.aircraft-model strong { font-size: 14px; }.aircraft-model>span,.aircraft-model small { font-size: 9px; }
+ .aircraft-specs { padding: 0 14px 12px; gap: 12px; flex-wrap: wrap; font-size: 9px; }.aircraft-specs a { margin-left: 0; }.aircraft-specs span { gap: 4px; }
+ .seat-layout { grid-template-columns: 1fr; gap: 16px; }.cabin-scroll { max-height: 390px; padding-inline: 12px; }.cabin-floor { padding-inline: 13px; }.cabin-columns,.cabin-row { gap: 4px; grid-template-columns: repeat(var(--seat-columns),minmax(0,1fr)) 20px repeat(var(--seat-columns),minmax(0,1fr)); }.cabin-row::before { left:-8px; }.cabin-row::after { right:-8px; }
+ .seat-map-heading { padding: 16px 14px 12px; }.seat-legend { padding-inline: 14px; }.seat-detail { padding: 20px; min-height: 0; }.seat-proceed { padding: 16px 20px; }.seat-placeholder { padding-top: 6px; }.seat-note { font-size: 10px; }
+}
+@media(prefers-reduced-motion:reduce) { .seat-button { transition: none; } }
+
+.seat-back-map { display: none; }
+@media(max-width:760px) { .seat-back-map { display: block; font-size: 12px; padding: 12px 20px; text-decoration: underline; min-height: 44px; } }
+
+/* Photos and labels stay separate so live seat data never comes from an image. */
+.cabin-preview-photo,.seat-placeholder-photo { background-image: url('/seats/cabin-atlas.webp'); background-size: 100% 200%; background-repeat: no-repeat; }
+.cabin-preview-photo { position: absolute; inset: 0; }
+.cabin-preview-camera { position: absolute; inset: 0; transition: transform 280ms var(--ease); }
+.cabin-preview-labels { position: absolute; inset: 0; }
+.preview-seat-label { position: absolute; transform: translate(-50%,-50%); display: grid; place-items: center; height: 25px; min-width: 25px; padding: 0 5px; font-size: 10px; font-weight: 600; border-radius: 999px; background: #fff; color: #18364d; box-shadow: 0 2px 10px #0004; }
+.preview-seat-label.active { background: #8d3b25; color: #fff; box-shadow: 0 0 0 2px #fff,0 3px 20px #0005; }
+.seat-placeholder-photo { aspect-ratio: 2; margin-top: 24px; border-radius: 16px; background-position: top; }
+.seat-experience,.passenger-form { animation: seat-panel-enter 250ms var(--ease) both; }
+@keyframes seat-panel-enter { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+.keyboard-selection .cabin-preview-camera { transition: none; }
+@media(max-width:760px) { .preview-seat-label { height: 20px; min-width: 20px; font-size: 9px; }.seat-preview { margin-inline: -6px; width: calc(100% + 12px); } }
+@media(prefers-reduced-motion:reduce) { .cabin-preview-camera { transition: none; transform: none !important; }.seat-experience,.passenger-form { animation: none; } }
+
+@media(max-width:760px) { .seat-button { min-height: 46px; font-size: 9px; } }
+
+.aircraft-3d { position: relative; min-height: 400px; }
+.aircraft-viewport { position: relative; height: clamp(340px,36vw,510px); overflow: hidden; }
+.aircraft-viewport canvas { display: block; width: 100%; height: 100%; cursor: grab; touch-action: none; }
+.aircraft-viewport canvas:active { cursor: grabbing; }
+.aircraft-3d-status { position: absolute; inset: 0; display: grid; place-content: center; gap: 12px; text-align: center; padding: 100px 24px; color: #18364d; background: #e5e9ef; }
+.aircraft-3d-status button { text-decoration: underline; min-height: 44px; }
+.aircraft-3d-tools { position: absolute; bottom: 14px; inset-inline: 18px; display: flex; align-items: center; justify-content: space-between; gap: 12px; color: #18364d; }
+.aircraft-3d-tools>span { font-size: 11px; padding: 8px 12px; background: #ffffffe0; border-radius: 99px; }
+.aircraft-3d-tools>div { display: flex; border-radius: 99px; background: #ffffffe0; border: 1px solid #fff; }
+.aircraft-3d-tools button { min-width: 40px; min-height: 40px; padding: 8px 12px; border-radius: 99px; font-size: 12px; }
+.aircraft-3d-tools button:hover { background: #dae3e9; }
+.aircraft-3d-marker { position: absolute; z-index: 1; pointer-events: none; transform: translate(-50%,calc(-100% - 30px)); background: #8d3b25; color: #fff; border: 2px solid white; padding: 6px 12px; border-radius: 99px; font-size: 12px; font-weight: 600; box-shadow: 0 4px 12px #0003; }
+.aircraft-3d-marker i { position: absolute; height: 30px; top: 100%; left: 50%; border-left: 1px solid #8d3b25; }
+.aircraft-3d-marker i::after { content: ''; position: absolute; width: 6px; height: 6px; bottom: -3px; left: -4px; background: #b35b3c; border: 1px solid white; border-radius: 50%; }
+@media(max-width:760px) { .aircraft-3d-tools>span { display: none; }.aircraft-3d-tools { justify-content: center; }.aircraft-3d { min-height: 370px; }.aircraft-viewport { height: 370px; } }
+
+@media(max-width:760px) { .aircraft-3d-tools button { min-width: 32px; padding-inline: 7px; font-size: 11px; } }
+
+.cabin-doors { display:flex; justify-content:space-between; gap:8px; margin:12px -6px; color:#176247; font-size:11px; font-weight:700; }
+.cabin-doors span { padding:6px 9px; border:1px solid #369674; border-radius:6px; background:#e4f3ec; }
+.cabin-emergency { position:absolute; inset:5px 0 auto; display:flex; justify-content:space-between; align-items:center; gap:6px; color:#8b4819; font-size:10px; font-weight:700; white-space:nowrap; }
+.cabin-emergency span { padding:1px 8px; background:#f8e6cf; border:1px solid #b76d30; border-radius:4px; }
+.aircraft-exit-key {display:flex;gap:16px;font-size:11px;align-items:center;}
+.aircraft-exit-key span {display:flex;gap:6px;align-items:center;}
+.aircraft-exit-key i {width:8px;height:8px;background:#238262;border-radius:2px;}
+.aircraft-exit-key .emergency {background:#c98529;}

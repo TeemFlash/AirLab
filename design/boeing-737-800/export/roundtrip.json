@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "axis_order": [
+    "X length",
+    "Y span",
+    "Z height"
+  ],
+  "expected_m": [
+    39.47,
+    34.32,
+    12.55
+  ],
+  "glb_raw_dimensions_m": [
+    39.47000086041691,
+    34.31999969482422,
+    12.550001576306077
+  ],
+  "fbx_reimport_dimensions_m": [
+    39.46999740600586,
+    34.31999969482422,
+    12.550000667572021
+  ],
+  "glb_note": "export_yup=False intentionally retains requested Z-up coordinates; set export_yup=True for conventional glTF Y-up consumers."
+}

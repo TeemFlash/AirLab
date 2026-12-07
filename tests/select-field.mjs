@@ -1,0 +1,36 @@
+import {chromium} from '/home/sam/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright/index.mjs';
+import assert from 'node:assert/strict';
+import fs from 'node:fs/promises';
+import {fileURLToPath} from 'node:url';
+import {createServer} from '../frontend/node_modules/vite/dist/node/index.js';
+const frontend=fileURLToPath(new URL('../frontend/',import.meta.url));
+const fixture=`select-field-check-${process.pid}.html`;
+await fs.writeFile(`${frontend}/${fixture}`, '<!doctype html><html lang="en"><head><meta name="viewport" content="width=device-width, initial-scale=1"></head><body><main id="root"></main><script type="module">\nimport React from \'react\';\nimport {createRoot} from \'react-dom/client\';\nimport SelectField from \'/src/SelectField.tsx\';\nimport \'/src/style.css\';\nconst e=React.createElement;\nfunction App(){\n const [value,setValue]=React.useState(\'\');\n const options=[{value:\'\',label:\'All airports\'},{value:\'1\',label:\'Almaty\',detail:\'ALA · Kazakhstan\'},{value:\'2\',label:\'Astana\',detail:\'NQZ · Kazakhstan\'},...Array.from({length:30},(_,i)=>({value:String(i+3),label:`City ${i+3}`}))];\n return e(\'div\',{id:\'fixture\',style:{padding:\'30px\',maxWidth:\'350px\'}},\n  e(SelectField,{id:\'from\',label:\'From\',value,options,onChange:setValue}),\n  e(\'output\',{id:\'value\'},value),\n  e(\'button\',{id:\'next\',style:{display:\'block\',padding:\'15px\'}},\'Next\'),\n  e(SelectField,{id:\'empty\',label:\'Empty\',value:\'\',options:[],onChange:()=>{}}));\n}\ncreateRoot(document.getElementById(\'root\')).render(e(App));\n</script></body></html>\n', {flag:'wx'});
+const server=await createServer({root:frontend,server:{host:'127.0.0.1',port:8129,strictPort:true},logLevel:'error'});
+await server.listen();
+const browser=await chromium.launch({executablePath:'/opt/google/chrome/chrome',headless:true,args:['--no-sandbox']});
+const page=await browser.newPage({viewport:{width:375,height:667},reducedMotion:'reduce',hasTouch:true});
+const errors=[];page.on('pageerror',e=>errors.push(e.message));
+const trigger=page.getByRole('combobox',{name:'From',exact:true});
+const options=page.getByRole('listbox');
+try{
+ await page.goto(`http://127.0.0.1:8129/${fixture}`);
+ await trigger.click();assert(await options.isVisible());
+ await page.keyboard.press('End');assert.equal(await trigger.getAttribute('aria-activedescendant'),'from-option-32');
+ assert(await options.evaluate(el=>el.scrollTop>0));
+ await page.keyboard.press('Enter');assert.equal(await page.locator('#value').innerText(),'32');assert(await trigger.evaluate(el=>el===document.activeElement));
+ await page.keyboard.press('Home');await page.keyboard.press('Enter');assert.equal(await page.locator('#value').innerText(),'');
+ await page.keyboard.press('a');assert.equal(await trigger.getAttribute('aria-activedescendant'),'from-option-1');
+ await page.keyboard.press('a');assert.equal(await trigger.getAttribute('aria-activedescendant'),'from-option-2');
+ await page.keyboard.press('Enter');assert.equal(await page.locator('#value').innerText(),'2');
+ await trigger.click();await page.keyboard.press('ArrowDown');await page.keyboard.press('Escape');assert.equal(await page.locator('#value').innerText(),'2');assert.equal(await options.count(),0);
+ await trigger.click();await page.keyboard.press('Tab');assert.equal(await options.count(),0);assert(await page.locator('#next').evaluate(el=>el===document.activeElement));
+ await trigger.click();await page.mouse.click(365,650);assert.equal(await options.count(),0);
+ await trigger.click();const box=await options.boundingBox();assert(box.x>=0&&box.x+box.width<=375&&box.y+box.height<=667);
+ await page.getByRole('option',{name:'Almaty ALA · Kazakhstan',exact:true}).tap();assert.equal(await page.locator('#value').innerText(),'1');
+ await page.locator('#fixture').evaluate(el=>{el.style.position='fixed';el.style.bottom='0';el.style.width='350px';});
+ await trigger.click();const above=await options.boundingBox(),field=await trigger.boundingBox();assert(above.y+above.height<=field.y-7);assert(above.y>=0);
+ await page.setViewportSize({width:320,height:568});const resized=await options.boundingBox();assert(resized.x>=0&&resized.x+resized.width<=320);
+ assert(await page.getByRole('combobox',{name:'Empty',exact:true}).isDisabled());assert.deepEqual(errors,[]);
+ console.log(JSON.stringify({passed:12,checks:['open/close','End scroll','Enter commit and focus','Home','repeated-letter typeahead','Escape preserves value','Tab next focus','outside click','375 viewport bounds','pointer selection','popup flips upward','320 viewport resize and empty field'],pageErrors:errors}));
+}finally{await browser.close();await server.close();await fs.unlink(`${frontend}/${fixture}`);}

@@ -1,0 +1,96 @@
+.journey-collection {
+  --journey-panel: rgba(255,255,255,.78);
+  --journey-tag: rgba(255,255,255,.82);
+  padding-block: 42px 56px;
+}
+
+.journey-collection-heading { margin-bottom: 26px; }
+.journey-collection-heading .eyebrow { color: var(--muted); margin-bottom: 14px; }
+.journey-collection-heading h2 { max-width: 700px; font-size: clamp(38px,5.1vw,70px); line-height: 1.04; letter-spacing: -.045em; }
+.journey-collection-grid { display: grid; gap: 18px; }
+.journey-card {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  min-width: 0;
+  min-height: 310px;
+  padding: 14px;
+  overflow: hidden;
+  isolation: isolate;
+  border-radius: var(--radius);
+  background: var(--glass-solid);
+  text-align: left;
+  color: var(--ink);
+}
+.journey-feature { min-height: 360px; }
+.journey-card > img { position: absolute; z-index: -1; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 650ms var(--ease); }
+.journey-tag {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  right: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+  max-width: calc(100% - 28px);
+  min-height: 34px;
+  padding: 8px 11px;
+  border-radius: var(--pill);
+  background: var(--journey-tag);
+  font-size: 11px;
+  line-height: 1.4;
+  font-weight: 550;
+}
+.journey-caption {
+  display: grid;
+  gap: 10px;
+  width: 100%;
+  min-width: 0;
+  padding: 17px;
+  border-radius: var(--radius-sm);
+  background: var(--journey-panel);
+}
+.journey-city { display: block; font-size: 39px; line-height: 1.02; letter-spacing: -.04em; font-weight: 650; overflow-wrap: anywhere; }
+.journey-feature .journey-city { font-size: clamp(48px,6.1vw,84px); }
+.journey-route,.journey-hotel { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; font-size: 11px; line-height: 1.5; color: var(--muted); }
+.journey-hotel { font-size: 12px; }
+.journey-price-row { display: flex; align-items: end; justify-content: space-between; gap: 16px; margin-top: 3px; }
+.journey-price { display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px; }
+.journey-price small { color: var(--muted); font-size: 11px; }
+.journey-price strong { font-size: 25px; line-height: 1.2; letter-spacing: -.025em; font-weight: 650; }
+.journey-arrow { display: grid; place-items: center; width: 42px; height: 42px; flex-shrink: 0; color: var(--accent); border-radius: var(--circle); border: 1px solid var(--glass-border); background: var(--field-bg); }
+.journey-arrow svg { transition: transform 250ms var(--ease); }
+.reveal-ready .journey-collection:not(.is-visible) .journey-card > img { transform: scale(1.065); }
+.journey-card:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+@media(min-width:600px) {
+  .journey-card { padding: 20px; min-height: 330px; }
+  .journey-feature { min-height: 440px; }
+  .journey-tag { top: 20px; left: 20px; max-width: calc(100% - 40px); }
+  .journey-caption { padding: 22px; }
+  .journey-route { font-size: 12px; }
+}
+@media(min-width:900px) {
+  .journey-collection { padding-block: 58px 70px; }
+  .journey-collection-heading { margin-bottom: 32px; }
+  .journey-collection-grid { grid-template-columns: 1.16fr 1fr; gap: 22px; }
+  .journey-feature { grid-row: span 2; min-height: 0; }
+  .journey-stay { min-height: 300px; }
+  .journey-feature .journey-caption { padding: 26px; gap: 15px; }
+  .journey-feature .journey-price strong { font-size: 32px; }
+  .journey-feature .journey-arrow { width: 50px; height: 50px; }
+}
+@media(hover:hover) and (pointer:fine) {
+  .journey-card:hover > img { transform: scale(1.035); }
+  .journey-card:hover .journey-arrow svg { transform: translate(2px,-2px); }
+}
+@media(prefers-reduced-motion:reduce) {
+  .journey-card > img,.journey-arrow svg { transition: none; }
+  .journey-card:hover > img,.journey-card:hover .journey-arrow svg { transform: none; }
+}
+@media(prefers-reduced-transparency:reduce) {
+  .journey-caption,.journey-tag { background: var(--glass-solid); -webkit-backdrop-filter: none; backdrop-filter: none; }
+}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))) {
+  .journey-caption,.journey-tag { background: var(--glass-solid); }
+}

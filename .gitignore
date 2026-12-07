@@ -1,0 +1,20 @@
+# secrets and local state
+.env
+.venv/
+node_modules/
+frontend/dist/
+__pycache__/
+.pytest_cache/
+.taste-skill/
+.DS_Store
+
+# local test output and large working files
+shots/
+design/boeing-737-800/export/*.blend
+design/boeing-737-800/export/*.fbx
+design/boeing-737-800/export/textures/
+design/boeing-737-800/sources/
+design/boeing-737-800/renders/
+design/boeing-737-800/*.zip
+design/boeing-737-800/*.log
+design/seat-concepts/*.png

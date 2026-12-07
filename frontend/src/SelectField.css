@@ -1,0 +1,77 @@
+.select-field {
+  position: relative;
+  min-width: 0;
+  padding: 12px 14px 2px;
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-sm);
+  background: var(--field-bg);
+}
+.select-field > .select-field-label {
+  display: block;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1.4;
+  cursor: pointer;
+}
+.select-field-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+  min-width: 0;
+  min-height: 40px;
+  padding: 3px 0 5px;
+  text-align: left;
+  font-size: 14px;
+  line-height: 1.4;
+  font-weight: 550;
+  border-radius: 8px;
+}
+.select-field-trigger > span { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.select-field-trigger > svg { transition: transform 180ms var(--ease); }
+.select-field-trigger[aria-expanded=true] > svg { transform: rotate(180deg); }
+.select-field-trigger:focus-visible { outline-offset: 3px; }
+.select-field-options {
+  position: fixed;
+  z-index: 100;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 6px;
+  border: 1px solid var(--glass-border);
+  border-radius: 18px;
+  color: var(--ink);
+  background: var(--glass-readable-bg);
+  box-shadow: inset 0 1px 0 var(--glass-highlight),0 12px 40px rgba(16,42,67,.18);
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturation));
+  backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturation));
+  scrollbar-width: none;
+  animation: select-reveal 150ms var(--ease) both;
+}
+.select-field-option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 46px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  font-size: 14px;
+  line-height: 1.4;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.select-field-option-label { display: block; font-weight: 550; }
+.select-field-option small { display: block; margin-top: 3px; color: var(--muted); font-size: 12px; }
+.select-field-option[aria-selected=true] { color: var(--accent); }
+.select-field-option.is-active { background: var(--accent-soft); outline: 1px solid var(--line); outline-offset: -1px; }
+@keyframes select-reveal { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
+@media(min-width:768px) { .select-field-trigger { font-size: 15px; } }
+@media(prefers-reduced-motion:reduce) { .select-field-options { animation: none; } .select-field-trigger > svg { transition: none; } }
+@media(prefers-reduced-transparency:reduce) { .select-field-options { background: var(--glass-solid); -webkit-backdrop-filter: none; backdrop-filter: none; } }
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))) { .select-field-options { background: var(--glass-solid); } }

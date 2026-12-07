@@ -1,0 +1,30 @@
+[
+  {
+    "file": "A320.glb",
+    "source": "https://github.com/amvlab/aircraft-models/blob/main/models/A320_nologo.glb",
+    "license": "CC BY 4.0",
+    "sha256": "08cc60caafe3d0937f3e12e72c28bcb96dfdb39763ac124bcd4da8adaea11ab9",
+    "modifications": "GLB unchanged. Runtime orientation, uniform scale, lighting and clipping. Cabin geometry is an original illustrative layout."
+  },
+  {
+    "file": "B738.glb",
+    "source": "https://github.com/amvlab/aircraft-models/blob/main/models/B737_nologo.glb",
+    "license": "CC BY 4.0",
+    "sha256": "fa1f96261ac9e29d0c7c9ce239fde72f1109029527e1540794e237d581435d2d",
+    "modifications": "GLB unchanged. Runtime orientation, uniform scale, lighting and clipping. Cabin geometry is an original illustrative layout."
+  },
+  {
+    "file": "A321.glb",
+    "source": "https://github.com/Ysurac/FlightAirMap-3dmodels/blob/master/a320/glTF2/A321.glb",
+    "license": "GPL v2",
+    "sha256": "c6e223e01386e5f184e6dea6e83b2956964ee24ae32832f8600dbca5d7e6d7af",
+    "modifications": "GLB unchanged. Runtime orientation, uniform scale, lighting and clipping. Cabin geometry is an original illustrative layout."
+  },
+  {
+    "file": "E190.glb",
+    "source": "https://github.com/Ysurac/FlightAirMap-3dmodels/blob/master/e190/glTF2/E190.glb",
+    "license": "GPL v2",
+    "sha256": "1f44507cf61b869170545c89f8f9e536566ccebea289ca75e1419f148713407f",
+    "modifications": "GLB unchanged. Runtime orientation, uniform scale, lighting and clipping. Cabin geometry is an original illustrative layout."
+  }
+]

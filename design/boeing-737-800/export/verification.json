@@ -1,0 +1,5966 @@
+{
+  "passed": true,
+  "failures": [],
+  "dimensions": {
+    "length": {
+      "actual_m": 39.46999931335449,
+      "target_m": 39.47,
+      "relative_error": 1.739664318914699e-08
+    },
+    "span": {
+      "actual_m": 34.31999969482422,
+      "target_m": 34.32,
+      "relative_error": 8.892068226521476e-09
+    },
+    "height": {
+      "actual_m": 12.550000667572021,
+      "target_m": 12.55,
+      "relative_error": 5.31929897030942e-08
+    }
+  },
+  "bounds": {
+    "min": [
+      -21.969999313354492,
+      -17.15999984741211,
+      -3.200000286102295
+    ],
+    "max": [
+      17.5,
+      17.15999984741211,
+      9.350000381469727
+    ]
+  },
+  "triangles": 295640,
+  "triangle_budget": 300000,
+  "mesh_count": 575,
+  "gear_wing_check": {
+    "checked_vertices": 732,
+    "max_protrusion_m": -0.09104382991790771
+  },
+  "checklist_features": {
+    "main_gear_below_wing_upper_surface": true,
+    "nose_at_least_20_sections": true,
+    "six_cockpit_windows": true,
+    "eight_door_exit_windows": true,
+    "glazing_recessed": true,
+    "APU_Exhaust": true,
+    "Tail_White_Light": true,
+    "Radome_Seam": true,
+    "Wing_Root_Fairing_L": true,
+    "Wing_Root_Fairing_R": true,
+    "Fin_Root_Fairing": true,
+    "Stabilizer_Root_Fairing_L": true,
+    "Stabilizer_Root_Fairing_R": true,
+    "Nose_Oleo": true,
+    "Nose_Lower_Cylinder": true,
+    "Nose_Piston": true,
+    "Nose_Torque_Upper": true,
+    "Nose_Torque_Lower": true,
+    "Nose_Hydraulic_Hose": true,
+    "L_Oleo": true,
+    "L_Lower_Cylinder": true,
+    "L_Piston": true,
+    "L_Torque_Upper": true,
+    "L_Torque_Lower": true,
+    "L_Hydraulic_Hose": true,
+    "R_Oleo": true,
+    "R_Lower_Cylinder": true,
+    "R_Piston": true,
+    "R_Torque_Upper": true,
+    "R_Torque_Lower": true,
+    "R_Hydraulic_Hose": true,
+    "six_wheels_from_specs": true,
+    "painted_airframe_no_mirror_metal": true,
+    "port_red_starboard_green": true,
+    "white_tail_light": true,
+    "red_only_port_and_beacons": true
+  },
+  "topology": [
+    {
+      "name": "Cockpit_Glass_L_1",
+      "vertices": 210,
+      "triangles": 416,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0025726493657460617,
+      "uv": true
+    },
+    {
+      "name": "Cockpit_Frame_L_1",
+      "vertices": 156,
+      "triangles": 312,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0025774731464168494,
+      "uv": true
+    },
+    {
+      "name": "Cockpit_Glass_L_2",
+      "vertices": 186,
+      "triangles": 368,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.002724293610329233,
+      "uv": true
+    },
+    {
+      "name": "Cockpit_Frame_L_2",
+      "vertices": 138,
+      "triangles": 276,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.002205712953432267,
+      "uv": true
+    },
+    {
+      "name": "Cockpit_Glass_L_3",
+      "vertices": 138,
+      "triangles": 272,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0015102006670918353,
+      "uv": true
+    },
+    {
+      "name": "Cockpit_Frame_L_3",
+      "vertices": 102,
+      "triangles": 204,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0014653390846174686,
+      "uv": true
+    },
+    {
+      "name": "Cockpit_Glass_R_1",
+      "vertices": 210,
+      "triangles": 416,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.002572649365746051,
+      "uv": true
+    },
+    {
+      "name": "Cockpit_Frame_R_1",
+      "vertices": 156,
+      "triangles": 312,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.002582274182206832,
+      "uv": true
+    },
+    {
+      "name": "Cockpit_Glass_R_2",
+      "vertices": 186,
+      "triangles": 368,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.002724293610329263,
+      "uv": true
+    },
+    {
+      "name": "Cockpit_Frame_R_2",
+      "vertices": 138,
+      "triangles": 276,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.002205235752312018,
+      "uv": true
+    },
+    {
+      "name": "Cockpit_Glass_R_3",
+      "vertices": 138,
+      "triangles": 272,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0015102006670917089,
+      "uv": true
+    },
+    {
+      "name": "Cockpit_Frame_R_3",
+      "vertices": 102,
+      "triangles": 204,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0014676706399220896,
+      "uv": true
+    },
+    {
+      "name": "Wing_L",
+      "vertices": 2254,
+      "triangles": 4504,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 17.89856706856402,
+      "uv": true
+    },
+    {
+      "name": "Wing_Root_LE_L",
+      "vertices": 315,
+      "triangles": 626,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.9642092877126301,
+      "uv": true
+    },
+    {
+      "name": "Krueger_L_1",
+      "vertices": 270,
+      "triangles": 536,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.34733073120033786,
+      "uv": true
+    },
+    {
+      "name": "Krueger_L_2",
+      "vertices": 270,
+      "triangles": 536,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.2752477620083754,
+      "uv": true
+    },
+    {
+      "name": "Krueger_L_3",
+      "vertices": 270,
+      "triangles": 536,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.22804218950235666,
+      "uv": true
+    },
+    {
+      "name": "Slat_L_4",
+      "vertices": 270,
+      "triangles": 536,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.42666558188418946,
+      "uv": true
+    },
+    {
+      "name": "Slat_L_5",
+      "vertices": 270,
+      "triangles": 536,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.2728102282434692,
+      "uv": true
+    },
+    {
+      "name": "Slat_L_6",
+      "vertices": 270,
+      "triangles": 536,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.16214681364384323,
+      "uv": true
+    },
+    {
+      "name": "Slat_L_7",
+      "vertices": 270,
+      "triangles": 536,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.08310569138591797,
+      "uv": true
+    },
+    {
+      "name": "Wing_TE_L_0",
+      "vertices": 180,
+      "triangles": 356,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0255650783517891,
+      "uv": true
+    },
+    {
+      "name": "Wing_TE_L_1",
+      "vertices": 180,
+      "triangles": 356,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.007425622012623145,
+      "uv": true
+    },
+    {
+      "name": "Wing_TE_L_2",
+      "vertices": 180,
+      "triangles": 356,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0028389785380010246,
+      "uv": true
+    },
+    {
+      "name": "Wing_TE_L_3",
+      "vertices": 180,
+      "triangles": 356,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.01042693697093297,
+      "uv": true
+    },
+    {
+      "name": "Flap_L_1_1",
+      "vertices": 414,
+      "triangles": 824,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.976848473138911,
+      "uv": true
+    },
+    {
+      "name": "Flap_L_1_2",
+      "vertices": 405,
+      "triangles": 806,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.14907953832593956,
+      "uv": true
+    },
+    {
+      "name": "Flap_L_2_1",
+      "vertices": 414,
+      "triangles": 824,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.5285050475525008,
+      "uv": true
+    },
+    {
+      "name": "Flap_L_2_2",
+      "vertices": 405,
+      "triangles": 806,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.08065447001514385,
+      "uv": true
+    },
+    {
+      "name": "Aileron_L",
+      "vertices": 495,
+      "triangles": 986,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.1582038952236046,
+      "uv": true
+    },
+    {
+      "name": "Spoiler_L_1",
+      "vertices": 8,
+      "triangles": 12,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.03800490639529029,
+      "uv": true
+    },
+    {
+      "name": "Spoiler_L_2",
+      "vertices": 8,
+      "triangles": 12,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.031192424948258607,
+      "uv": true
+    },
+    {
+      "name": "Spoiler_L_3",
+      "vertices": 8,
+      "triangles": 12,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.025971257505386015,
+      "uv": true
+    },
+    {
+      "name": "Spoiler_L_4",
+      "vertices": 8,
+      "triangles": 12,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.02321935637539046,
+      "uv": true
+    },
+    {
+      "name": "Spoiler_L_5",
+      "vertices": 8,
+      "triangles": 12,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.022376509845973294,
+      "uv": true
+    },
+    {
+      "name": "Spoiler_L_6",
+      "vertices": 8,
+      "triangles": 12,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.02565344950943399,
+      "uv": true
+    },
+    {
+      "name": "Flap_Track_Fairing_L_1",
+      "vertices": 266,
+      "triangles": 528,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.1198370078544851,
+      "uv": true
+    },
+    {
+      "name": "Flap_Track_Fairing_L_2",
+      "vertices": 266,
+      "triangles": 528,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.1198370078544851,
+      "uv": true
+    },
+    {
+      "name": "Flap_Track_Fairing_L_3",
+      "vertices": 266,
+      "triangles": 528,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.1198370078544851,
+      "uv": true
+    },
+    {
+      "name": "Wing_R",
+      "vertices": 2254,
+      "triangles": 4504,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 17.89856706856401,
+      "uv": true
+    },
+    {
+      "name": "Wing_Root_LE_R",
+      "vertices": 315,
+      "triangles": 626,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.9642092877126298,
+      "uv": true
+    },
+    {
+      "name": "Krueger_R_1",
+      "vertices": 270,
+      "triangles": 536,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.3473307312003375,
+      "uv": true
+    },
+    {
+      "name": "Krueger_R_2",
+      "vertices": 270,
+      "triangles": 536,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.27524776200837536,
+      "uv": true
+    },
+    {
+      "name": "Krueger_R_3",
+      "vertices": 270,
+      "triangles": 536,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.22804218950235622,
+      "uv": true
+    },
+    {
+      "name": "Slat_R_4",
+      "vertices": 270,
+      "triangles": 536,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.42666558188418974,
+      "uv": true
+    },
+    {
+      "name": "Slat_R_5",
+      "vertices": 270,
+      "triangles": 536,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.2728102282434681,
+      "uv": true
+    },
+    {
+      "name": "Slat_R_6",
+      "vertices": 270,
+      "triangles": 536,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.16214681364384273,
+      "uv": true
+    },
+    {
+      "name": "Slat_R_7",
+      "vertices": 270,
+      "triangles": 536,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.08310569138591842,
+      "uv": true
+    },
+    {
+      "name": "Wing_TE_R_0",
+      "vertices": 180,
+      "triangles": 356,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0255650783517885,
+      "uv": true
+    },
+    {
+      "name": "Wing_TE_R_1",
+      "vertices": 180,
+      "triangles": 356,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.007425622012622812,
+      "uv": true
+    },
+    {
+      "name": "Wing_TE_R_2",
+      "vertices": 180,
+      "triangles": 356,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.002838978538000969,
+      "uv": true
+    },
+    {
+      "name": "Wing_TE_R_3",
+      "vertices": 180,
+      "triangles": 356,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.010426936970933304,
+      "uv": true
+    },
+    {
+      "name": "Flap_R_1_1",
+      "vertices": 414,
+      "triangles": 824,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.9768484731389101,
+      "uv": true
+    },
+    {
+      "name": "Flap_R_1_2",
+      "vertices": 405,
+      "triangles": 806,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.14907953832593923,
+      "uv": true
+    },
+    {
+      "name": "Flap_R_2_1",
+      "vertices": 414,
+      "triangles": 824,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.5285050475525012,
+      "uv": true
+    },
+    {
+      "name": "Flap_R_2_2",
+      "vertices": 405,
+      "triangles": 806,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.08065447001514436,
+      "uv": true
+    },
+    {
+      "name": "Aileron_R",
+      "vertices": 495,
+      "triangles": 986,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.1582038952236044,
+      "uv": true
+    },
+    {
+      "name": "Spoiler_R_1",
+      "vertices": 8,
+      "triangles": 12,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.03800490639529029,
+      "uv": true
+    },
+    {
+      "name": "Spoiler_R_2",
+      "vertices": 8,
+      "triangles": 12,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.031192424948258676,
+      "uv": true
+    },
+    {
+      "name": "Spoiler_R_3",
+      "vertices": 8,
+      "triangles": 12,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.02597125750538598,
+      "uv": true
+    },
+    {
+      "name": "Spoiler_R_4",
+      "vertices": 8,
+      "triangles": 12,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.023219356375390535,
+      "uv": true
+    },
+    {
+      "name": "Spoiler_R_5",
+      "vertices": 8,
+      "triangles": 12,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.02237650984597285,
+      "uv": true
+    },
+    {
+      "name": "Spoiler_R_6",
+      "vertices": 8,
+      "triangles": 12,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.025653449509433712,
+      "uv": true
+    },
+    {
+      "name": "Flap_Track_Fairing_R_1",
+      "vertices": 266,
+      "triangles": 528,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.11983700785448513,
+      "uv": true
+    },
+    {
+      "name": "Flap_Track_Fairing_R_2",
+      "vertices": 266,
+      "triangles": 528,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.1198370078544851,
+      "uv": true
+    },
+    {
+      "name": "Flap_Track_Fairing_R_3",
+      "vertices": 266,
+      "triangles": 528,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.11983700785448512,
+      "uv": true
+    },
+    {
+      "name": "Stabilizer_L",
+      "vertices": 945,
+      "triangles": 1886,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 4.186515463892651,
+      "uv": true
+    },
+    {
+      "name": "Elevator_L",
+      "vertices": 598,
+      "triangles": 1192,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.2256570037019332,
+      "uv": true
+    },
+    {
+      "name": "Elevator_L_Root",
+      "vertices": 405,
+      "triangles": 806,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.30725901127177774,
+      "uv": true
+    },
+    {
+      "name": "Elevator_L_Tip",
+      "vertices": 405,
+      "triangles": 806,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.06075840709499713,
+      "uv": true
+    },
+    {
+      "name": "Elevator_BalanceTab_L",
+      "vertices": 405,
+      "triangles": 806,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.09788796464497024,
+      "uv": true
+    },
+    {
+      "name": "Stabilizer_R",
+      "vertices": 945,
+      "triangles": 1886,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 4.186515463892638,
+      "uv": true
+    },
+    {
+      "name": "Elevator_R",
+      "vertices": 598,
+      "triangles": 1192,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.22565700370193464,
+      "uv": true
+    },
+    {
+      "name": "Elevator_R_Root",
+      "vertices": 405,
+      "triangles": 806,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.3072590112717781,
+      "uv": true
+    },
+    {
+      "name": "Elevator_R_Tip",
+      "vertices": 405,
+      "triangles": 806,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.06075840709499765,
+      "uv": true
+    },
+    {
+      "name": "Elevator_BalanceTab_R",
+      "vertices": 405,
+      "triangles": 806,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.09788796464496874,
+      "uv": true
+    },
+    {
+      "name": "Vertical_Stabilizer",
+      "vertices": 1485,
+      "triangles": 2966,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 7.531488475164274,
+      "uv": true
+    },
+    {
+      "name": "Rudder",
+      "vertices": 1485,
+      "triangles": 2966,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.1932974983661955,
+      "uv": true
+    },
+    {
+      "name": "Wing_Root_Fairing_L",
+      "vertices": 762,
+      "triangles": 1520,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 3.7943371342362004,
+      "uv": true
+    },
+    {
+      "name": "Stabilizer_Root_Fairing_L",
+      "vertices": 482,
+      "triangles": 960,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.9377410034985627,
+      "uv": true
+    },
+    {
+      "name": "Wing_Root_Fairing_R",
+      "vertices": 762,
+      "triangles": 1520,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 3.7943371342362004,
+      "uv": true
+    },
+    {
+      "name": "Stabilizer_Root_Fairing_R",
+      "vertices": 482,
+      "triangles": 960,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.9377410034985628,
+      "uv": true
+    },
+    {
+      "name": "Tail_Stabilizer_Junction",
+      "vertices": 482,
+      "triangles": 960,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.16289900578890357,
+      "uv": true
+    },
+    {
+      "name": "Fin_Root_Fairing",
+      "vertices": 762,
+      "triangles": 1520,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.9303422817786556,
+      "uv": true
+    },
+    {
+      "name": "Engine_Nacelle_L",
+      "vertices": 1520,
+      "triangles": 3040,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 5.952070877741341,
+      "uv": true
+    },
+    {
+      "name": "Engine_Pylon_L",
+      "vertices": 96,
+      "triangles": 188,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.4226183566335502,
+      "uv": true
+    },
+    {
+      "name": "Spinner_L",
+      "vertices": 182,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.061094876666194765,
+      "uv": true
+    },
+    {
+      "name": "FanBlade_L_01",
+      "vertices": 70,
+      "triangles": 136,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0018770849139911083,
+      "uv": true
+    },
+    {
+      "name": "FanBlade_L_02",
+      "vertices": 70,
+      "triangles": 136,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0018770856635650012,
+      "uv": true
+    },
+    {
+      "name": "FanBlade_L_03",
+      "vertices": 70,
+      "triangles": 136,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0018770864716748533,
+      "uv": true
+    },
+    {
+      "name": "FanBlade_L_04",
+      "vertices": 70,
+      "triangles": 136,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0018770839824269465,
+      "uv": true
+    },
+    {
+      "name": "FanBlade_L_05",
+      "vertices": 70,
+      "triangles": 136,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.001877084749976588,
+      "uv": true
+    },
+    {
+      "name": "FanBlade_L_06",
+      "vertices": 70,
+      "triangles": 136,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.001877084713069133,
+      "uv": true
+    },
+    {
+      "name": "FanBlade_L_07",
+      "vertices": 70,
+      "triangles": 136,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0018770855819031456,
+      "uv": true
+    },
+    {
+      "name": "FanBlade_L_08",
+      "vertices": 70,
+      "triangles": 136,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.001877084205541597,
+      "uv": true
+    },
+    {
+      "name": "FanBlade_L_09",
+      "vertices": 70,
+      "triangles": 136,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0018770847505408085,
+      "uv": true
+    },
+    {
+      "name": "FanBlade_L_10",
+      "vertices": 70,
+      "triangles": 136,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.001877084039199566,
+      "uv": true
+    },
+    {
+      "name": "FanBlade_L_11",
+      "vertices": 70,
+      "triangles": 136,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0018770851129184282,
+      "uv": true
+    },
+    {
+      "name": "FanBlade_L_12",
+      "vertices": 70,
+      "triangles": 136,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0018770844862095427,
+      "uv": true
+    },
+    {
+      "name": "FanBlade_L_13",
+      "vertices": 70,
+      "triangles": 136,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0018770847698069827,
+      "uv": true
+    },
+    {
+      "name": "FanBlade_L_14",
+      "vertices": 70,
+      "triangles": 136,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.001877085619513867,
+      "uv": true
+    },
+    {
+      "name": "FanBlade_L_15",
+      "vertices": 70,
+      "triangles": 136,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0018770862798691947,
+      "uv": true
+    },
+    {
+      "name": "FanBlade_L_16",
+      "vertices": 70,
+      "triangles": 136,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0018770843040874464,
+      "uv": true
+    },
+    {
+      "name": "FanBlade_L_17",
+      "vertices": 70,
+      "triangles": 136,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0018770846389664186,
+      "uv": true
+    },
+    {
+      "name": "FanBlade_L_18",
+      "vertices": 70,
+      "triangles": 136,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.001877084601890316,
+      "uv": true
+    },
+    {
+      "name": "FanBlade_L_19",
+      "vertices": 70,
+      "triangles": 136,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.001877085566959473,
+      "uv": true
+    },
+    {
+      "name": "FanBlade_L_20",
+      "vertices": 70,
+      "triangles": 136,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.001877083575002836,
+      "uv": true
+    },
+    {
+      "name": "FanBlade_L_21",
+      "vertices": 70,
+      "triangles": 136,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00187708482249986,
+      "uv": true
+    },
+    {
+      "name": "FanBlade_L_22",
+      "vertices": 70,
+      "triangles": 136,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0018770841379357496,
+      "uv": true
+    },
+    {
+      "name": "FanBlade_L_23",
+      "vertices": 70,
+      "triangles": 136,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0018770848751781632,
+      "uv": true
+    },
+    {
+      "name": "FanBlade_L_24",
+      "vertices": 70,
+      "triangles": 136,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0018770845159511895,
+      "uv": true
+    },
+    {
+      "name": "Core_Exhaust_L",
+      "vertices": 182,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.48307154308199185,
+      "uv": true
+    },
+    {
+      "name": "Cowl_Seam_L_0.22",
+      "vertices": 480,
+      "triangles": 960,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0005964992303805004,
+      "uv": true
+    },
+    {
+      "name": "Cowl_Seam_L_1.65",
+      "vertices": 480,
+      "triangles": 960,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0005800101026197133,
+      "uv": true
+    },
+    {
+      "name": "Engine_Nacelle_R",
+      "vertices": 1520,
+      "triangles": 3040,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 5.95207087872693,
+      "uv": true
+    },
+    {
+      "name": "Engine_Pylon_R",
+      "vertices": 96,
+      "triangles": 188,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.42261836124958574,
+      "uv": true
+    },
+    {
+      "name": "Spinner_R",
+      "vertices": 182,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.06109487666619477,
+      "uv": true
+    },
+    {
+      "name": "FanBlade_R_01",
+      "vertices": 70,
+      "triangles": 136,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0018770849139906625,
+      "uv": true
+    },
+    {
+      "name": "FanBlade_R_02",
+      "vertices": 70,
+      "triangles": 136,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0018770856635651509,
+      "uv": true
+    },
+    {
+      "name": "FanBlade_R_03",
+      "vertices": 70,
+      "triangles": 136,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0018770864716747347,
+      "uv": true
+    },
+    {
+      "name": "FanBlade_R_04",
+      "vertices": 70,
+      "triangles": 136,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.001877083982426532,
+      "uv": true
+    },
+    {
+      "name": "FanBlade_R_05",
+      "vertices": 70,
+      "triangles": 136,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0018770847499767571,
+      "uv": true
+    },
+    {
+      "name": "FanBlade_R_06",
+      "vertices": 70,
+      "triangles": 136,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0018770847130690116,
+      "uv": true
+    },
+    {
+      "name": "FanBlade_R_07",
+      "vertices": 70,
+      "triangles": 136,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.001877085581903585,
+      "uv": true
+    },
+    {
+      "name": "FanBlade_R_08",
+      "vertices": 70,
+      "triangles": 136,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.001877084205541545,
+      "uv": true
+    },
+    {
+      "name": "FanBlade_R_09",
+      "vertices": 70,
+      "triangles": 136,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0018770847505410228,
+      "uv": true
+    },
+    {
+      "name": "FanBlade_R_10",
+      "vertices": 70,
+      "triangles": 136,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0018770840391996997,
+      "uv": true
+    },
+    {
+      "name": "FanBlade_R_11",
+      "vertices": 70,
+      "triangles": 136,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.001877085112918279,
+      "uv": true
+    },
+    {
+      "name": "FanBlade_R_12",
+      "vertices": 70,
+      "triangles": 136,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0018770844862091881,
+      "uv": true
+    },
+    {
+      "name": "FanBlade_R_13",
+      "vertices": 70,
+      "triangles": 136,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0018770847698069658,
+      "uv": true
+    },
+    {
+      "name": "FanBlade_R_14",
+      "vertices": 70,
+      "triangles": 136,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00187708561951388,
+      "uv": true
+    },
+    {
+      "name": "FanBlade_R_15",
+      "vertices": 70,
+      "triangles": 136,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.001877086279869321,
+      "uv": true
+    },
+    {
+      "name": "FanBlade_R_16",
+      "vertices": 70,
+      "triangles": 136,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0018770843040871316,
+      "uv": true
+    },
+    {
+      "name": "FanBlade_R_17",
+      "vertices": 70,
+      "triangles": 136,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.001877084638966387,
+      "uv": true
+    },
+    {
+      "name": "FanBlade_R_18",
+      "vertices": 70,
+      "triangles": 136,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0018770846018903455,
+      "uv": true
+    },
+    {
+      "name": "FanBlade_R_19",
+      "vertices": 70,
+      "triangles": 136,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0018770855669594357,
+      "uv": true
+    },
+    {
+      "name": "FanBlade_R_20",
+      "vertices": 70,
+      "triangles": 136,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0018770835750028417,
+      "uv": true
+    },
+    {
+      "name": "FanBlade_R_21",
+      "vertices": 70,
+      "triangles": 136,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0018770848224999546,
+      "uv": true
+    },
+    {
+      "name": "FanBlade_R_22",
+      "vertices": 70,
+      "triangles": 136,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0018770841379359068,
+      "uv": true
+    },
+    {
+      "name": "FanBlade_R_23",
+      "vertices": 70,
+      "triangles": 136,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0018770848751782417,
+      "uv": true
+    },
+    {
+      "name": "FanBlade_R_24",
+      "vertices": 70,
+      "triangles": 136,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0018770845159515757,
+      "uv": true
+    },
+    {
+      "name": "Core_Exhaust_R",
+      "vertices": 182,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.4830715430819919,
+      "uv": true
+    },
+    {
+      "name": "Cowl_Seam_R_0.22",
+      "vertices": 480,
+      "triangles": 960,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0005964992119465625,
+      "uv": true
+    },
+    {
+      "name": "Cowl_Seam_R_1.65",
+      "vertices": 480,
+      "triangles": 960,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0005800099922290352,
+      "uv": true
+    },
+    {
+      "name": "Gear_Nose_Oleo",
+      "vertices": 32,
+      "triangles": 60,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.01321909790206009,
+      "uv": true
+    },
+    {
+      "name": "Gear_Nose_Lower_Cylinder",
+      "vertices": 32,
+      "triangles": 60,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.003706431894368727,
+      "uv": true
+    },
+    {
+      "name": "Gear_Nose_Piston",
+      "vertices": 32,
+      "triangles": 60,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.005568292106768149,
+      "uv": true
+    },
+    {
+      "name": "Gear_Nose_Axle",
+      "vertices": 32,
+      "triangles": 60,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.003989049871154841,
+      "uv": true
+    },
+    {
+      "name": "Gear_Nose_Drag_Brace",
+      "vertices": 32,
+      "triangles": 60,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.003587432089426838,
+      "uv": true
+    },
+    {
+      "name": "Gear_Nose_Torque_Upper",
+      "vertices": 32,
+      "triangles": 60,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0003962063096934524,
+      "uv": true
+    },
+    {
+      "name": "Gear_Nose_Torque_Lower",
+      "vertices": 32,
+      "triangles": 60,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0010711264504290466,
+      "uv": true
+    },
+    {
+      "name": "Gear_Nose_Hydraulic_Hose",
+      "vertices": 30,
+      "triangles": 56,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007415171685977839,
+      "uv": true
+    },
+    {
+      "name": "Tyre_Nose_-1",
+      "vertices": 2624,
+      "triangles": 5248,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.044842031978325536,
+      "uv": true
+    },
+    {
+      "name": "Tyre_Nose_-1_Rim",
+      "vertices": 96,
+      "triangles": 188,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.01969323032327687,
+      "uv": true
+    },
+    {
+      "name": "Tyre_Nose_-1_Hub_-1",
+      "vertices": 48,
+      "triangles": 92,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0004696588083944204,
+      "uv": true
+    },
+    {
+      "name": "Tyre_Nose_-1_Bolt_-1_0",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641723021558211e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_Nose_-1_Bolt_-1_1",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641723021558211e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_Nose_-1_Bolt_-1_2",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641723021558211e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_Nose_-1_Bolt_-1_3",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641723021558211e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_Nose_-1_Bolt_-1_4",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641723021558211e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_Nose_-1_Bolt_-1_5",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641723021558211e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_Nose_-1_Bolt_-1_6",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641723021558211e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_Nose_-1_Bolt_-1_7",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641723021558211e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_Nose_-1_Bolt_-1_8",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641723021558211e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_Nose_-1_Bolt_-1_9",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641723021558211e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_Nose_-1_Hub_1",
+      "vertices": 48,
+      "triangles": 92,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0004696589565288755,
+      "uv": true
+    },
+    {
+      "name": "Tyre_Nose_-1_Bolt_1_0",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641723021558211e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_Nose_-1_Bolt_1_1",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641723021558211e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_Nose_-1_Bolt_1_2",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641723021558211e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_Nose_-1_Bolt_1_3",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641723021558211e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_Nose_-1_Bolt_1_4",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641723021558211e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_Nose_-1_Bolt_1_5",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641723021558211e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_Nose_-1_Bolt_1_6",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641723021558211e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_Nose_-1_Bolt_1_7",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641723021558211e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_Nose_-1_Bolt_1_8",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641723021558211e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_Nose_-1_Bolt_1_9",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641723021558211e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_Nose_1",
+      "vertices": 2624,
+      "triangles": 5248,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0448420318834144,
+      "uv": true
+    },
+    {
+      "name": "Tyre_Nose_1_Rim",
+      "vertices": 96,
+      "triangles": 188,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.01969323032327687,
+      "uv": true
+    },
+    {
+      "name": "Tyre_Nose_1_Hub_-1",
+      "vertices": 48,
+      "triangles": 92,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0004696589565288755,
+      "uv": true
+    },
+    {
+      "name": "Tyre_Nose_1_Bolt_-1_0",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641723021558211e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_Nose_1_Bolt_-1_1",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641723021558211e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_Nose_1_Bolt_-1_2",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641723021558211e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_Nose_1_Bolt_-1_3",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641723021558211e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_Nose_1_Bolt_-1_4",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641723021558211e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_Nose_1_Bolt_-1_5",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641723021558211e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_Nose_1_Bolt_-1_6",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641723021558211e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_Nose_1_Bolt_-1_7",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641723021558211e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_Nose_1_Bolt_-1_8",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641723021558211e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_Nose_1_Bolt_-1_9",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641723021558211e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_Nose_1_Hub_1",
+      "vertices": 48,
+      "triangles": 92,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0004696588083944204,
+      "uv": true
+    },
+    {
+      "name": "Tyre_Nose_1_Bolt_1_0",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641723021558211e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_Nose_1_Bolt_1_1",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641723021558211e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_Nose_1_Bolt_1_2",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641723021558211e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_Nose_1_Bolt_1_3",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641723021558211e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_Nose_1_Bolt_1_4",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641723021558211e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_Nose_1_Bolt_1_5",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641723021558211e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_Nose_1_Bolt_1_6",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641723021558211e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_Nose_1_Bolt_1_7",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641723021558211e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_Nose_1_Bolt_1_8",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641723021558211e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_Nose_1_Bolt_1_9",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641723021558211e-05,
+      "uv": true
+    },
+    {
+      "name": "Gear_Nose_Door_-1",
+      "vertices": 56,
+      "triangles": 108,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.02504389279402415,
+      "uv": true
+    },
+    {
+      "name": "Gear_Nose_Door_1",
+      "vertices": 56,
+      "triangles": 108,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.02504389279402415,
+      "uv": true
+    },
+    {
+      "name": "Gear_L_Oleo",
+      "vertices": 32,
+      "triangles": 60,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.027123371913213602,
+      "uv": true
+    },
+    {
+      "name": "Gear_L_Lower_Cylinder",
+      "vertices": 32,
+      "triangles": 60,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.007604977494992624,
+      "uv": true
+    },
+    {
+      "name": "Gear_L_Piston",
+      "vertices": 32,
+      "triangles": 60,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.01142519852818793,
+      "uv": true
+    },
+    {
+      "name": "Gear_L_Axle",
+      "vertices": 32,
+      "triangles": 60,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.027778446824422588,
+      "uv": true
+    },
+    {
+      "name": "Gear_L_Drag_Brace",
+      "vertices": 32,
+      "triangles": 60,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.008001907450832887,
+      "uv": true
+    },
+    {
+      "name": "Gear_L_Torque_Upper",
+      "vertices": 32,
+      "triangles": 60,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.000602582635024991,
+      "uv": true
+    },
+    {
+      "name": "Gear_L_Torque_Lower",
+      "vertices": 32,
+      "triangles": 60,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0021512015033652646,
+      "uv": true
+    },
+    {
+      "name": "Gear_L_Hydraulic_Hose",
+      "vertices": 30,
+      "triangles": 56,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0005935074245109438,
+      "uv": true
+    },
+    {
+      "name": "Tyre_L_-1",
+      "vertices": 2624,
+      "triangles": 5248,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.29281370057163286,
+      "uv": true
+    },
+    {
+      "name": "Tyre_L_-1_Rim",
+      "vertices": 96,
+      "triangles": 188,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.08217789591341287,
+      "uv": true
+    },
+    {
+      "name": "Tyre_L_-1_Hub_-1",
+      "vertices": 48,
+      "triangles": 92,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0019598423991785702,
+      "uv": true
+    },
+    {
+      "name": "Tyre_L_-1_Bolt_-1_0",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_L_-1_Bolt_-1_1",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_L_-1_Bolt_-1_2",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_L_-1_Bolt_-1_3",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_L_-1_Bolt_-1_4",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_L_-1_Bolt_-1_5",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_L_-1_Bolt_-1_6",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_L_-1_Bolt_-1_7",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_L_-1_Bolt_-1_8",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_L_-1_Bolt_-1_9",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_L_-1_Hub_1",
+      "vertices": 48,
+      "triangles": 92,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0019598423991785702,
+      "uv": true
+    },
+    {
+      "name": "Tyre_L_-1_Bolt_1_0",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_L_-1_Bolt_1_1",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_L_-1_Bolt_1_2",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_L_-1_Bolt_1_3",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_L_-1_Bolt_1_4",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_L_-1_Bolt_1_5",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_L_-1_Bolt_1_6",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_L_-1_Bolt_1_7",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_L_-1_Bolt_1_8",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_L_-1_Bolt_1_9",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_L_1",
+      "vertices": 2624,
+      "triangles": 5248,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.292813700571635,
+      "uv": true
+    },
+    {
+      "name": "Tyre_L_1_Rim",
+      "vertices": 96,
+      "triangles": 188,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.08217789591341287,
+      "uv": true
+    },
+    {
+      "name": "Tyre_L_1_Hub_-1",
+      "vertices": 48,
+      "triangles": 92,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0019598423991785702,
+      "uv": true
+    },
+    {
+      "name": "Tyre_L_1_Bolt_-1_0",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_L_1_Bolt_-1_1",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_L_1_Bolt_-1_2",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_L_1_Bolt_-1_3",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_L_1_Bolt_-1_4",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_L_1_Bolt_-1_5",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_L_1_Bolt_-1_6",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_L_1_Bolt_-1_7",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_L_1_Bolt_-1_8",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_L_1_Bolt_-1_9",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_L_1_Hub_1",
+      "vertices": 48,
+      "triangles": 92,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0019598423991785702,
+      "uv": true
+    },
+    {
+      "name": "Tyre_L_1_Bolt_1_0",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_L_1_Bolt_1_1",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_L_1_Bolt_1_2",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_L_1_Bolt_1_3",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_L_1_Bolt_1_4",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_L_1_Bolt_1_5",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_L_1_Bolt_1_6",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_L_1_Bolt_1_7",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_L_1_Bolt_1_8",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_L_1_Bolt_1_9",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Gear_L_Door_-1",
+      "vertices": 56,
+      "triangles": 108,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.027694199438950913,
+      "uv": true
+    },
+    {
+      "name": "Gear_L_Door_1",
+      "vertices": 56,
+      "triangles": 108,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.027694199438950913,
+      "uv": true
+    },
+    {
+      "name": "Gear_R_Oleo",
+      "vertices": 32,
+      "triangles": 60,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.027123371913213602,
+      "uv": true
+    },
+    {
+      "name": "Gear_R_Lower_Cylinder",
+      "vertices": 32,
+      "triangles": 60,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.007604977494992624,
+      "uv": true
+    },
+    {
+      "name": "Gear_R_Piston",
+      "vertices": 32,
+      "triangles": 60,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.01142519852818793,
+      "uv": true
+    },
+    {
+      "name": "Gear_R_Axle",
+      "vertices": 32,
+      "triangles": 60,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.027778446824422588,
+      "uv": true
+    },
+    {
+      "name": "Gear_R_Drag_Brace",
+      "vertices": 32,
+      "triangles": 60,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.008001907450832887,
+      "uv": true
+    },
+    {
+      "name": "Gear_R_Torque_Upper",
+      "vertices": 32,
+      "triangles": 60,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.000602582635024991,
+      "uv": true
+    },
+    {
+      "name": "Gear_R_Torque_Lower",
+      "vertices": 32,
+      "triangles": 60,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0021512015033652646,
+      "uv": true
+    },
+    {
+      "name": "Gear_R_Hydraulic_Hose",
+      "vertices": 30,
+      "triangles": 56,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0005935074245108332,
+      "uv": true
+    },
+    {
+      "name": "Tyre_R_-1",
+      "vertices": 2624,
+      "triangles": 5248,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.2928137005716426,
+      "uv": true
+    },
+    {
+      "name": "Tyre_R_-1_Rim",
+      "vertices": 96,
+      "triangles": 188,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.08217789591341287,
+      "uv": true
+    },
+    {
+      "name": "Tyre_R_-1_Hub_-1",
+      "vertices": 48,
+      "triangles": 92,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0019598423991785702,
+      "uv": true
+    },
+    {
+      "name": "Tyre_R_-1_Bolt_-1_0",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_R_-1_Bolt_-1_1",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_R_-1_Bolt_-1_2",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_R_-1_Bolt_-1_3",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_R_-1_Bolt_-1_4",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_R_-1_Bolt_-1_5",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_R_-1_Bolt_-1_6",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_R_-1_Bolt_-1_7",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_R_-1_Bolt_-1_8",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_R_-1_Bolt_-1_9",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_R_-1_Hub_1",
+      "vertices": 48,
+      "triangles": 92,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0019598423991785702,
+      "uv": true
+    },
+    {
+      "name": "Tyre_R_-1_Bolt_1_0",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_R_-1_Bolt_1_1",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_R_-1_Bolt_1_2",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_R_-1_Bolt_1_3",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_R_-1_Bolt_1_4",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_R_-1_Bolt_1_5",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_R_-1_Bolt_1_6",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_R_-1_Bolt_1_7",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_R_-1_Bolt_1_8",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_R_-1_Bolt_1_9",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_R_1",
+      "vertices": 2624,
+      "triangles": 5248,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.29281370057163336,
+      "uv": true
+    },
+    {
+      "name": "Tyre_R_1_Rim",
+      "vertices": 96,
+      "triangles": 188,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.08217789591341287,
+      "uv": true
+    },
+    {
+      "name": "Tyre_R_1_Hub_-1",
+      "vertices": 48,
+      "triangles": 92,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0019598423991785702,
+      "uv": true
+    },
+    {
+      "name": "Tyre_R_1_Bolt_-1_0",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_R_1_Bolt_-1_1",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_R_1_Bolt_-1_2",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_R_1_Bolt_-1_3",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_R_1_Bolt_-1_4",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_R_1_Bolt_-1_5",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_R_1_Bolt_-1_6",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_R_1_Bolt_-1_7",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_R_1_Bolt_-1_8",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_R_1_Bolt_-1_9",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_R_1_Hub_1",
+      "vertices": 48,
+      "triangles": 92,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0019598423991785702,
+      "uv": true
+    },
+    {
+      "name": "Tyre_R_1_Bolt_1_0",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_R_1_Bolt_1_1",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_R_1_Bolt_1_2",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_R_1_Bolt_1_3",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_R_1_Bolt_1_4",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_R_1_Bolt_1_5",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_R_1_Bolt_1_6",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_R_1_Bolt_1_7",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_R_1_Bolt_1_8",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Tyre_R_1_Bolt_1_9",
+      "vertices": 12,
+      "triangles": 20,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 1.0641584269304593e-05,
+      "uv": true
+    },
+    {
+      "name": "Gear_R_Door_-1",
+      "vertices": 56,
+      "triangles": 108,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.027694199438950913,
+      "uv": true
+    },
+    {
+      "name": "Gear_R_Door_1",
+      "vertices": 56,
+      "triangles": 108,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.027694199438950913,
+      "uv": true
+    },
+    {
+      "name": "Window_L_01",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872318168329877,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_L_01",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0002699972434409199,
+      "uv": true
+    },
+    {
+      "name": "Window_L_02",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872330940641892,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_L_02",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0002622701630141345,
+      "uv": true
+    },
+    {
+      "name": "Window_L_03",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872339504594837,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_L_03",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0002563315670365213,
+      "uv": true
+    },
+    {
+      "name": "Window_L_04",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872326988765518,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_L_04",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00025235795527402214,
+      "uv": true
+    },
+    {
+      "name": "Window_L_05",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00078723172699842,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_L_05",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0002503548495797706,
+      "uv": true
+    },
+    {
+      "name": "Window_L_06",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872336679245161,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_L_06",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00025013060834266996,
+      "uv": true
+    },
+    {
+      "name": "Window_L_07",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872339321412371,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_L_07",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0002501311783444744,
+      "uv": true
+    },
+    {
+      "name": "Window_L_08",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872341564060205,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_L_08",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00025013114408458997,
+      "uv": true
+    },
+    {
+      "name": "Window_L_09",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872338833406064,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_L_09",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0002501285167796649,
+      "uv": true
+    },
+    {
+      "name": "Window_L_10",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872341564058565,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_L_10",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00025012837892901324,
+      "uv": true
+    },
+    {
+      "name": "Window_L_12",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.000787233800033032,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_L_12",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0002501284925945748,
+      "uv": true
+    },
+    {
+      "name": "Window_L_13",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872336822231532,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_L_13",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0002501285289237538,
+      "uv": true
+    },
+    {
+      "name": "Window_L_14",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872338833410869,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_L_14",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00025012851677959315,
+      "uv": true
+    },
+    {
+      "name": "Window_L_15",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872341564053374,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_L_15",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0002501283789290269,
+      "uv": true
+    },
+    {
+      "name": "Window_L_16",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872338833383732,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_L_16",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0002501287870830457,
+      "uv": true
+    },
+    {
+      "name": "Window_L_17",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872338833397835,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_L_17",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00025013126810212753,
+      "uv": true
+    },
+    {
+      "name": "Window_L_18",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872339193145249,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_L_18",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0002501312407211715,
+      "uv": true
+    },
+    {
+      "name": "Window_L_19",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872338201244894,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_L_19",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00025013127163445154,
+      "uv": true
+    },
+    {
+      "name": "Window_L_20",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872338964313281,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_L_20",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00025013104241468543,
+      "uv": true
+    },
+    {
+      "name": "Window_L_21",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872338805002154,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_L_21",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00025013076132194656,
+      "uv": true
+    },
+    {
+      "name": "Window_L_26",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872340139541537,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_L_26",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00025013069054345347,
+      "uv": true
+    },
+    {
+      "name": "Window_L_27",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872339013270408,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_L_27",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0002501308223044768,
+      "uv": true
+    },
+    {
+      "name": "Window_L_28",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872340971295909,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_L_28",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00025013106404604604,
+      "uv": true
+    },
+    {
+      "name": "Window_L_29",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872338833397646,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_L_29",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00025013126810212016,
+      "uv": true
+    },
+    {
+      "name": "Window_L_30",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872339193142805,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_L_30",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0002501311857265485,
+      "uv": true
+    },
+    {
+      "name": "Window_L_31",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872338833398076,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_L_31",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00025013126810211343,
+      "uv": true
+    },
+    {
+      "name": "Window_L_32",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872342921947527,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_L_32",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0002501299865852876,
+      "uv": true
+    },
+    {
+      "name": "Window_L_33",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872341564060042,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_L_33",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00025012837892908024,
+      "uv": true
+    },
+    {
+      "name": "Window_L_34",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872338402162022,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_L_34",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0002501283580950693,
+      "uv": true
+    },
+    {
+      "name": "Window_L_35",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872338000315872,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_L_35",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0002501284925946171,
+      "uv": true
+    },
+    {
+      "name": "Window_L_36",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872336822234999,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_L_36",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00025012852892339257,
+      "uv": true
+    },
+    {
+      "name": "Window_L_37",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872338833410045,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_L_37",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00025012851677964345,
+      "uv": true
+    },
+    {
+      "name": "Window_L_38",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872341564054198,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_L_38",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0002501283789291273,
+      "uv": true
+    },
+    {
+      "name": "Window_L_39",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872338833388691,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_L_39",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0002501284589666768,
+      "uv": true
+    },
+    {
+      "name": "Window_L_40",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.000787234982734033,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_L_40",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0002501298210994063,
+      "uv": true
+    },
+    {
+      "name": "Window_L_41",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872338458932856,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_L_41",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0002501311099106212,
+      "uv": true
+    },
+    {
+      "name": "Window_L_42",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872336679244311,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_L_42",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00025013060834295185,
+      "uv": true
+    },
+    {
+      "name": "Window_L_43",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872336965225107,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_L_43",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00025013134275343133,
+      "uv": true
+    },
+    {
+      "name": "Window_L_44",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872338345412504,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_L_44",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00025013078970417303,
+      "uv": true
+    },
+    {
+      "name": "Window_L_45",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872341564048985,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_L_45",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00025013103278508607,
+      "uv": true
+    },
+    {
+      "name": "Window_L_46",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.000787233932139344,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_L_46",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0002501312032910279,
+      "uv": true
+    },
+    {
+      "name": "Window_L_47",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872329700534995,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_L_47",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0002501232948322503,
+      "uv": true
+    },
+    {
+      "name": "Window_L_48",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872327851543336,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_L_48",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0002501446564174411,
+      "uv": true
+    },
+    {
+      "name": "Window_L_49",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872331798643474,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_L_49",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0002501773266985691,
+      "uv": true
+    },
+    {
+      "name": "Window_L_50",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872331026888557,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_L_50",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0002502023975749631,
+      "uv": true
+    },
+    {
+      "name": "Window_L_51",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872315332637658,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_L_51",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.000250256046999282,
+      "uv": true
+    },
+    {
+      "name": "Door_L_1",
+      "vertices": 604,
+      "triangles": 1208,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.013715455815514232,
+      "uv": true
+    },
+    {
+      "name": "Door_L_1_Seal",
+      "vertices": 384,
+      "triangles": 768,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0012641268867183003,
+      "uv": true
+    },
+    {
+      "name": "Door_L_1_Handle",
+      "vertices": 32,
+      "triangles": 60,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0001587062990316392,
+      "uv": true
+    },
+    {
+      "name": "Door_L_1_Glass",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0005319646446214537,
+      "uv": true
+    },
+    {
+      "name": "Door_L_1_Window_Frame",
+      "vertices": 168,
+      "triangles": 336,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0004112488666188508,
+      "uv": true
+    },
+    {
+      "name": "Door_L_2",
+      "vertices": 592,
+      "triangles": 1184,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.013714571813437841,
+      "uv": true
+    },
+    {
+      "name": "Door_L_2_Seal",
+      "vertices": 384,
+      "triangles": 768,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0012347692802149868,
+      "uv": true
+    },
+    {
+      "name": "Door_L_2_Handle",
+      "vertices": 32,
+      "triangles": 60,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0001587062990316392,
+      "uv": true
+    },
+    {
+      "name": "Door_L_2_Glass",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0005319655700840769,
+      "uv": true
+    },
+    {
+      "name": "Door_L_2_Window_Frame",
+      "vertices": 168,
+      "triangles": 336,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0003985739125219375,
+      "uv": true
+    },
+    {
+      "name": "Exit_L_1",
+      "vertices": 516,
+      "triangles": 1032,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.004572178164858346,
+      "uv": true
+    },
+    {
+      "name": "Exit_L_1_Seal",
+      "vertices": 288,
+      "triangles": 576,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0006618369208523647,
+      "uv": true
+    },
+    {
+      "name": "Exit_L_1_Handle",
+      "vertices": 32,
+      "triangles": 60,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00015870641727715922,
+      "uv": true
+    },
+    {
+      "name": "Exit_L_1_Glass",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0005964780119647645,
+      "uv": true
+    },
+    {
+      "name": "Exit_L_1_Window_Frame",
+      "vertices": 168,
+      "triangles": 336,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.000373333697068725,
+      "uv": true
+    },
+    {
+      "name": "Exit_L_2",
+      "vertices": 516,
+      "triangles": 1032,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.004572252253501128,
+      "uv": true
+    },
+    {
+      "name": "Exit_L_2_Seal",
+      "vertices": 288,
+      "triangles": 576,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0006618376485114956,
+      "uv": true
+    },
+    {
+      "name": "Exit_L_2_Handle",
+      "vertices": 32,
+      "triangles": 60,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0001587064468385392,
+      "uv": true
+    },
+    {
+      "name": "Exit_L_2_Glass",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0005964780930939324,
+      "uv": true
+    },
+    {
+      "name": "Exit_L_2_Window_Frame",
+      "vertices": 168,
+      "triangles": 336,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00037333363942368457,
+      "uv": true
+    },
+    {
+      "name": "Pitot_L_2.8",
+      "vertices": 24,
+      "triangles": 44,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00015340578670944104,
+      "uv": true
+    },
+    {
+      "name": "Pitot_L_3.25",
+      "vertices": 24,
+      "triangles": 44,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00015340578670944104,
+      "uv": true
+    },
+    {
+      "name": "Drain_L_11.1",
+      "vertices": 20,
+      "triangles": 36,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00018321281076936352,
+      "uv": true
+    },
+    {
+      "name": "Drain_L_30.2",
+      "vertices": 20,
+      "triangles": 36,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00018321290045828704,
+      "uv": true
+    },
+    {
+      "name": "Window_R_01",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872318168328646,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_R_01",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0002699234211189002,
+      "uv": true
+    },
+    {
+      "name": "Window_R_02",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872330940639606,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_R_02",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0002621969070486117,
+      "uv": true
+    },
+    {
+      "name": "Window_R_03",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872339504593272,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_R_03",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0002562691158850992,
+      "uv": true
+    },
+    {
+      "name": "Window_R_04",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872326988764187,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_R_04",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0002523156748558703,
+      "uv": true
+    },
+    {
+      "name": "Window_R_05",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872317269984322,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_R_05",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00025034014403981387,
+      "uv": true
+    },
+    {
+      "name": "Window_R_06",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872336679243387,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_R_06",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0002501305827257421,
+      "uv": true
+    },
+    {
+      "name": "Window_R_07",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872339321413368,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_R_07",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0002501311216440128,
+      "uv": true
+    },
+    {
+      "name": "Window_R_08",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.000787234156405798,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_R_08",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.000250130942042715,
+      "uv": true
+    },
+    {
+      "name": "Window_R_09",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872338833406637,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_R_09",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0002501284735464725,
+      "uv": true
+    },
+    {
+      "name": "Window_R_10",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872341564059918,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_R_10",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0002501283344997405,
+      "uv": true
+    },
+    {
+      "name": "Window_R_11",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872338402162252,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_R_11",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00025012839798939195,
+      "uv": true
+    },
+    {
+      "name": "Window_R_12",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872338000328547,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_R_12",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0002501284926332663,
+      "uv": true
+    },
+    {
+      "name": "Window_R_13",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872336822231565,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_R_13",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0002501284783613289,
+      "uv": true
+    },
+    {
+      "name": "Window_R_14",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872338833412559,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_R_14",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00025012847354635194,
+      "uv": true
+    },
+    {
+      "name": "Window_R_15",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872341564054085,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_R_15",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00025012833449966285,
+      "uv": true
+    },
+    {
+      "name": "Window_R_16",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872338833383808,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_R_16",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0002501287606308457,
+      "uv": true
+    },
+    {
+      "name": "Window_R_17",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872338833396662,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_R_17",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00025013127719569934,
+      "uv": true
+    },
+    {
+      "name": "Window_R_18",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872339193144241,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_R_18",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00025013118140936453,
+      "uv": true
+    },
+    {
+      "name": "Window_R_19",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872338201245397,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_R_19",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0002501312716067965,
+      "uv": true
+    },
+    {
+      "name": "Window_R_20",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872338964313233,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_R_20",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00025013103591367027,
+      "uv": true
+    },
+    {
+      "name": "Window_R_21",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.000787233880500248,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_R_21",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00025013084696331555,
+      "uv": true
+    },
+    {
+      "name": "Window_R_26",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872340139541027,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_R_26",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00025013077230108505,
+      "uv": true
+    },
+    {
+      "name": "Window_R_27",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872339013269948,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_R_27",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00025013090759515717,
+      "uv": true
+    },
+    {
+      "name": "Window_R_28",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872340971296135,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_R_28",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00025013105883309585,
+      "uv": true
+    },
+    {
+      "name": "Window_R_29",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872338833397548,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_R_29",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00025013127719573735,
+      "uv": true
+    },
+    {
+      "name": "Window_R_30",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872339193142127,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_R_30",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00025013129868045093,
+      "uv": true
+    },
+    {
+      "name": "Window_R_31",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872338833398585,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_R_31",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00025013127719564026,
+      "uv": true
+    },
+    {
+      "name": "Window_R_32",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872342921947937,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_R_32",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.000250129972824857,
+      "uv": true
+    },
+    {
+      "name": "Window_R_33",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872341564059021,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_R_33",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00025012833449951995,
+      "uv": true
+    },
+    {
+      "name": "Window_R_34",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872338402162015,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_R_34",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00025012839798953853,
+      "uv": true
+    },
+    {
+      "name": "Window_R_35",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.000787233800031563,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_R_35",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0002501284926334016,
+      "uv": true
+    },
+    {
+      "name": "Window_R_36",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.000787233682223343,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_R_36",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00025012847836145685,
+      "uv": true
+    },
+    {
+      "name": "Window_R_37",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872338833412218,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_R_37",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0002501284735463721,
+      "uv": true
+    },
+    {
+      "name": "Window_R_38",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872341564054077,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_R_38",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00025012833449961666,
+      "uv": true
+    },
+    {
+      "name": "Window_R_39",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872338833385794,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_R_39",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00025012843275185374,
+      "uv": true
+    },
+    {
+      "name": "Window_R_40",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872349827341284,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_R_40",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00025012962156546487,
+      "uv": true
+    },
+    {
+      "name": "Window_R_41",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872338458932374,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_R_41",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0002501310918503635,
+      "uv": true
+    },
+    {
+      "name": "Window_R_42",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872336679245404,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_R_42",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.000250130582725805,
+      "uv": true
+    },
+    {
+      "name": "Window_R_43",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872336965224123,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_R_43",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0002501312985719699,
+      "uv": true
+    },
+    {
+      "name": "Window_R_44",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872338345413232,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_R_44",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0002501307688752164,
+      "uv": true
+    },
+    {
+      "name": "Window_R_45",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.000787234156404997,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_R_45",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00025013100863372113,
+      "uv": true
+    },
+    {
+      "name": "Window_R_46",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872339321391996,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_R_46",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0002501312155289122,
+      "uv": true
+    },
+    {
+      "name": "Window_R_47",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872329700535259,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_R_47",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0002501216499143162,
+      "uv": true
+    },
+    {
+      "name": "Window_R_48",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872327851547525,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_R_48",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00025013627993965455,
+      "uv": true
+    },
+    {
+      "name": "Window_R_49",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872331798642971,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_R_49",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00025016321222140307,
+      "uv": true
+    },
+    {
+      "name": "Window_R_50",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872331026886979,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_R_50",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0002501838220670847,
+      "uv": true
+    },
+    {
+      "name": "Window_R_51",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0007872315332637476,
+      "uv": true
+    },
+    {
+      "name": "Window_Seal_R_51",
+      "vertices": 180,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0002502266227982922,
+      "uv": true
+    },
+    {
+      "name": "Door_R_1",
+      "vertices": 604,
+      "triangles": 1208,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.013713335283216997,
+      "uv": true
+    },
+    {
+      "name": "Door_R_1_Seal",
+      "vertices": 384,
+      "triangles": 768,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0012636084483745721,
+      "uv": true
+    },
+    {
+      "name": "Door_R_1_Handle",
+      "vertices": 32,
+      "triangles": 60,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0001587062990316392,
+      "uv": true
+    },
+    {
+      "name": "Door_R_1_Glass",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0005319646446217364,
+      "uv": true
+    },
+    {
+      "name": "Door_R_1_Window_Frame",
+      "vertices": 168,
+      "triangles": 336,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0004112509478887451,
+      "uv": true
+    },
+    {
+      "name": "Door_R_2",
+      "vertices": 592,
+      "triangles": 1184,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.013714254476191462,
+      "uv": true
+    },
+    {
+      "name": "Door_R_2_Seal",
+      "vertices": 384,
+      "triangles": 768,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0012334781282369736,
+      "uv": true
+    },
+    {
+      "name": "Door_R_2_Handle",
+      "vertices": 32,
+      "triangles": 60,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0001587062990316392,
+      "uv": true
+    },
+    {
+      "name": "Door_R_2_Glass",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0005319655700844715,
+      "uv": true
+    },
+    {
+      "name": "Door_R_2_Window_Frame",
+      "vertices": 168,
+      "triangles": 336,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0003984163979348018,
+      "uv": true
+    },
+    {
+      "name": "Exit_R_1",
+      "vertices": 516,
+      "triangles": 1032,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.004572840128010148,
+      "uv": true
+    },
+    {
+      "name": "Exit_R_1_Seal",
+      "vertices": 288,
+      "triangles": 576,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0006618368702559858,
+      "uv": true
+    },
+    {
+      "name": "Exit_R_1_Handle",
+      "vertices": 32,
+      "triangles": 60,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00015870641727715922,
+      "uv": true
+    },
+    {
+      "name": "Exit_R_1_Glass",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.000596478011964788,
+      "uv": true
+    },
+    {
+      "name": "Exit_R_1_Window_Frame",
+      "vertices": 168,
+      "triangles": 336,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0003733336510781198,
+      "uv": true
+    },
+    {
+      "name": "Exit_R_2",
+      "vertices": 516,
+      "triangles": 1032,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.004572764983120812,
+      "uv": true
+    },
+    {
+      "name": "Exit_R_2_Seal",
+      "vertices": 288,
+      "triangles": 576,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0006618376082961743,
+      "uv": true
+    },
+    {
+      "name": "Exit_R_2_Handle",
+      "vertices": 32,
+      "triangles": 60,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0001587064468385392,
+      "uv": true
+    },
+    {
+      "name": "Exit_R_2_Glass",
+      "vertices": 242,
+      "triangles": 480,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0005964780930939073,
+      "uv": true
+    },
+    {
+      "name": "Exit_R_2_Window_Frame",
+      "vertices": 168,
+      "triangles": 336,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0003733336308380614,
+      "uv": true
+    },
+    {
+      "name": "Cargo_Door_1",
+      "vertices": 434,
+      "triangles": 864,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.009939859148477202,
+      "uv": true
+    },
+    {
+      "name": "Cargo_Door_1_Seal",
+      "vertices": 324,
+      "triangles": 648,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0009007702171626706,
+      "uv": true
+    },
+    {
+      "name": "Cargo_Door_1_Handle",
+      "vertices": 32,
+      "triangles": 60,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0001587062990316392,
+      "uv": true
+    },
+    {
+      "name": "Cargo_Door_2",
+      "vertices": 434,
+      "triangles": 864,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.009939866131718753,
+      "uv": true
+    },
+    {
+      "name": "Cargo_Door_2_Seal",
+      "vertices": 324,
+      "triangles": 648,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0008746664032753138,
+      "uv": true
+    },
+    {
+      "name": "Cargo_Door_2_Handle",
+      "vertices": 32,
+      "triangles": 60,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0001587062990316392,
+      "uv": true
+    },
+    {
+      "name": "Pitot_R_2.8",
+      "vertices": 24,
+      "triangles": 44,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00015340578670944104,
+      "uv": true
+    },
+    {
+      "name": "Pitot_R_3.25",
+      "vertices": 24,
+      "triangles": 44,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00015340578670944104,
+      "uv": true
+    },
+    {
+      "name": "Drain_R_11.1",
+      "vertices": 20,
+      "triangles": 36,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00018321281076936352,
+      "uv": true
+    },
+    {
+      "name": "Drain_R_30.2",
+      "vertices": 20,
+      "triangles": 36,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00018321290045828704,
+      "uv": true
+    },
+    {
+      "name": "Radome_Seam",
+      "vertices": 576,
+      "triangles": 1152,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0015714467898956534,
+      "uv": true
+    },
+    {
+      "name": "APU_Exhaust",
+      "vertices": 256,
+      "triangles": 512,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00965137157820889,
+      "uv": true
+    },
+    {
+      "name": "Tail_White_Light",
+      "vertices": 182,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0003662678471252029,
+      "uv": true
+    },
+    {
+      "name": "Antenna_1",
+      "vertices": 6,
+      "triangles": 8,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.00046199945455799654,
+      "uv": true
+    },
+    {
+      "name": "Antenna_2",
+      "vertices": 6,
+      "triangles": 8,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0004619994545579957,
+      "uv": true
+    },
+    {
+      "name": "Antenna_3",
+      "vertices": 6,
+      "triangles": 8,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0004619994545579957,
+      "uv": true
+    },
+    {
+      "name": "Navigation_Light_L",
+      "vertices": 182,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0003662678471252029,
+      "uv": true
+    },
+    {
+      "name": "Landing_Light_L",
+      "vertices": 182,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0014469838370142758,
+      "uv": true
+    },
+    {
+      "name": "Navigation_Light_R",
+      "vertices": 182,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0003662678471252029,
+      "uv": true
+    },
+    {
+      "name": "Landing_Light_R",
+      "vertices": 182,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0014469838370142754,
+      "uv": true
+    },
+    {
+      "name": "Beacon_12",
+      "vertices": 182,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.0016956843814979522,
+      "uv": true
+    },
+    {
+      "name": "Beacon_18",
+      "vertices": 182,
+      "triangles": 360,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.001695684381497952,
+      "uv": true
+    },
+    {
+      "name": "Logo_L",
+      "vertices": 194,
+      "triangles": 384,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.005880019134798059,
+      "uv": true
+    },
+    {
+      "name": "Logo_R",
+      "vertices": 194,
+      "triangles": 384,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.005880019134797402,
+      "uv": true
+    },
+    {
+      "name": "Tail_Logo_L",
+      "vertices": 882,
+      "triangles": 1760,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.018760455131406267,
+      "uv": true
+    },
+    {
+      "name": "Tail_Logo_R",
+      "vertices": 882,
+      "triangles": 1760,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 0.018760455131406513,
+      "uv": true
+    },
+    {
+      "name": "Fuselage",
+      "vertices": 33666,
+      "triangles": 67328,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_vertices": 0,
+      "volume": 406.6664515107343,
+      "uv": true
+    }
+  ],
+  "tyres": [
+    {
+      "name": "Tyre_Nose_-1",
+      "ground_error": 9.059906007635732e-07,
+      "centre": [
+        13.40999984741211,
+        -0.11499984003603458,
+        -2.8570990562438965
+      ]
+    },
+    {
+      "name": "Tyre_Nose_1",
+      "ground_error": 9.059906007635732e-07,
+      "centre": [
+        13.40999984741211,
+        0.11500017158687115,
+        -2.8570990562438965
+      ]
+    },
+    {
+      "name": "Tyre_L_-1",
+      "ground_error": -4.7683715642676816e-08,
+      "centre": [
+        -2.189999997615814,
+        2.5,
+        -2.634850025177002
+      ]
+    },
+    {
+      "name": "Tyre_L_1",
+      "ground_error": -2.861022947442393e-07,
+      "centre": [
+        -2.1899998784065247,
+        3.2199997901916504,
+        -2.634850263595581
+      ]
+    },
+    {
+      "name": "Tyre_R_-1",
+      "ground_error": 1.9073486345888568e-07,
+      "centre": [
+        -2.1900002360343933,
+        -3.2199997901916504,
+        -2.634849786758423
+      ]
+    },
+    {
+      "name": "Tyre_R_1",
+      "ground_error": -4.7683715642676816e-08,
+      "centre": [
+        -2.1900001168251038,
+        -2.5,
+        -2.634850025177002
+      ]
+    }
+  ],
+  "gear": {
+    "track": 5.71999979019165,
+    "wheelbase": 15.599999904632568
+  },
+  "counts": {
+    "L": {
+      "fan_blades": 24,
+      "windows": 46
+    },
+    "R": {
+      "fan_blades": 24,
+      "windows": 47
+    }
+  },
+  "animation_pivots": [
+    "Krueger_L_1_Pivot",
+    "Krueger_L_2_Pivot",
+    "Krueger_L_3_Pivot",
+    "Slat_L_4_Pivot",
+    "Slat_L_5_Pivot",
+    "Slat_L_6_Pivot",
+    "Slat_L_7_Pivot",
+    "Flap_L_1_1_Pivot",
+    "Flap_L_1_2_Pivot",
+    "Flap_L_2_1_Pivot",
+    "Flap_L_2_2_Pivot",
+    "Aileron_L_Pivot",
+    "Spoiler_L_1_Pivot",
+    "Spoiler_L_2_Pivot",
+    "Spoiler_L_3_Pivot",
+    "Spoiler_L_4_Pivot",
+    "Spoiler_L_5_Pivot",
+    "Spoiler_L_6_Pivot",
+    "Krueger_R_1_Pivot",
+    "Krueger_R_2_Pivot",
+    "Krueger_R_3_Pivot",
+    "Slat_R_4_Pivot",
+    "Slat_R_5_Pivot",
+    "Slat_R_6_Pivot",
+    "Slat_R_7_Pivot",
+    "Flap_R_1_1_Pivot",
+    "Flap_R_1_2_Pivot",
+    "Flap_R_2_1_Pivot",
+    "Flap_R_2_2_Pivot",
+    "Aileron_R_Pivot",
+    "Spoiler_R_1_Pivot",
+    "Spoiler_R_2_Pivot",
+    "Spoiler_R_3_Pivot",
+    "Spoiler_R_4_Pivot",
+    "Spoiler_R_5_Pivot",
+    "Spoiler_R_6_Pivot",
+    "Elevator_L_Pivot",
+    "Elevator_BalanceTab_L_Pivot",
+    "Elevator_R_Pivot",
+    "Elevator_BalanceTab_R_Pivot",
+    "Rudder_Pivot",
+    "Fan_L_Pivot",
+    "Fan_R_Pivot",
+    "Gear_Nose_Pivot",
+    "Gear_Nose_Door_-1_Pivot",
+    "Gear_Nose_Door_1_Pivot",
+    "Gear_L_Pivot",
+    "Gear_L_Door_-1_Pivot",
+    "Gear_L_Door_1_Pivot",
+    "Gear_R_Pivot",
+    "Gear_R_Door_-1_Pivot",
+    "Gear_R_Door_1_Pivot",
+    "Door_L_1_Pivot",
+    "Door_L_2_Pivot",
+    "Exit_L_1_Pivot",
+    "Exit_L_2_Pivot",
+    "Door_R_1_Pivot",
+    "Door_R_2_Pivot",
+    "Exit_R_1_Pivot",
+    "Exit_R_2_Pivot",
+    "Cargo_Door_1_Pivot",
+    "Cargo_Door_2_Pivot"
+  ],
+  "accuracy_scope": "Dimension checks validate overall size, not proprietary loft/CG/window configuration accuracy. Topology checks are per closed part, not a watertight union of the assembly.",
+  "specs_sha256": "0bba978c4027522790facc733ed7100b6b9abff55fe9cd98cdf3b84249b883e6"
+}

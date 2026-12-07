@@ -1,0 +1,990 @@
+{
+  "identity": {
+    "model": "Boeing 737-800",
+    "variant": "Standard wingtips, CFM56-7B, deployed landing gear",
+    "units": "m",
+    "axes": "X forward, Y left, Z up",
+    "livery": "Zhumak Z monogram, original study livery"
+  },
+  "dimensions": {
+    "length": 39.47,
+    "span": 34.32,
+    "height": 12.55,
+    "fuselage_length": 38.02,
+    "fuselage_width": 3.76,
+    "horizontal_tail_span": 14.35
+  },
+  "origin": {
+    "cg_from_nose": 17.5,
+    "cg_above_ground": 3.2,
+    "status": "assumed nominal loaded CG, not computed from aircraft mass distribution"
+  },
+  "fuselage": {
+    "centre_height": 3.19,
+    "radius_vertical": 2.04,
+    "radial_segments": 96,
+    "longitudinal_steps": 160,
+    "stations": [
+      [
+        0,
+        0,
+        0,
+        -0.7599999999999998
+      ],
+      [
+        0.4,
+        0.16,
+        0.27,
+        -0.7399999999999998
+      ],
+      [
+        1.0,
+        0.39,
+        0.44,
+        -0.7399999999999998
+      ],
+      [
+        1.8,
+        0.65,
+        0.68,
+        -0.5899999999999999
+      ],
+      [
+        2.7,
+        0.85,
+        0.83,
+        -0.48
+      ],
+      [
+        3.8,
+        0.97,
+        0.9,
+        -0.3900000000000001
+      ],
+      [
+        5.1,
+        1,
+        0.94,
+        -0.29000000000000004
+      ],
+      [
+        8.0,
+        1.0,
+        1.0,
+        0.0
+      ],
+      [
+        29,
+        1,
+        1,
+        0
+      ],
+      [
+        31,
+        0.97,
+        0.97,
+        0.03
+      ],
+      [
+        33,
+        0.81,
+        0.84,
+        0.16
+      ],
+      [
+        35,
+        0.54,
+        0.59,
+        0.38
+      ],
+      [
+        36.8,
+        0.23,
+        0.29,
+        0.6
+      ],
+      [
+        37.4,
+        0.16,
+        0.32,
+        0.69
+      ],
+      [
+        38.02,
+        0.12,
+        0.15,
+        0.72
+      ]
+    ],
+    "panel_spacing": 0.508,
+    "skin_offset": 0.006,
+    "panel_depth": 0.008,
+    "frame_offset": 0.016,
+    "frame_radius": 0.018,
+    "nose_length": 5.1,
+    "nose_sections": 32,
+    "window_recess": 0.025,
+    "window_pocket": 0.085,
+    "door_recess": 0.004,
+    "lower_lobe_exponent": 0.35,
+    "panel_radial_steps": 4,
+    "panel_edge_step": 0.12
+  },
+  "wing": {
+    "area": 124.6,
+    "quarter_chord_sweep_deg": 25.0,
+    "dihedral_deg": 6.0,
+    "root_quarter_station": 15.85,
+    "root_height": 1.72,
+    "stations": [
+      [
+        0,
+        7.5
+      ],
+      [
+        1.88,
+        6.3
+      ],
+      [
+        5.6,
+        3.9
+      ],
+      [
+        17.16,
+        1.52
+      ]
+    ],
+    "normalize_chords_to_area": true,
+    "airfoil": "NACA 2412-inspired surrogate, thickness varies; NOT Boeing proprietary section",
+    "camber": 0.02,
+    "camber_position": 0.4,
+    "thickness_root": 0.14,
+    "thickness_tip": 0.1,
+    "incidence_root_deg": 2.0,
+    "incidence_tip_deg": -1.0,
+    "span_samples": 48,
+    "chord_samples": 22,
+    "leading_edge_fraction": 0.13,
+    "trailing_hinge_fraction": 0.72,
+    "gap_fraction": 0.002,
+    "leading_breaks": [
+      1.9,
+      2.85,
+      3.8,
+      4.83,
+      7.9,
+      11.0,
+      14.1,
+      17.16
+    ],
+    "flap_ranges": [
+      [
+        1.9,
+        6.1
+      ],
+      [
+        6.15,
+        12.4
+      ]
+    ],
+    "aileron_range": [
+      12.45,
+      16.65
+    ],
+    "spoiler_ranges": [
+      [
+        2.0,
+        3.5
+      ],
+      [
+        3.6,
+        5.1
+      ],
+      [
+        5.2,
+        6.7
+      ],
+      [
+        6.8,
+        8.3
+      ],
+      [
+        8.4,
+        10.0
+      ],
+      [
+        10.1,
+        12.2
+      ]
+    ],
+    "spoiler_chord": [
+      0.53,
+      0.71
+    ],
+    "spoiler_thickness": 0.025,
+    "fairing_spans": [
+      3.0,
+      6.5,
+      9.1
+    ],
+    "fairing_length": 2.3,
+    "fairing_radius": 0.16,
+    "edge_gap_m": 0.008,
+    "fairing_offset": [
+      -0.55,
+      0,
+      0.18
+    ],
+    "spoiler_raise": 0.012,
+    "flap_secondary_fraction": 0.9,
+    "flap_secondary_gap": 0.002,
+    "root_fairing": [
+      17.7,
+      1.62,
+      1.94,
+      4.4,
+      0.52,
+      0.4
+    ]
+  },
+  "tail": {
+    "horizontal_root_le": 32.9,
+    "horizontal_root_chord": 4.6,
+    "horizontal_tip_le": 38.0,
+    "horizontal_tip_chord": 1.47,
+    "horizontal_root_height": 4.36,
+    "horizontal_tip_height": 5.25,
+    "horizontal_thickness": 0.1,
+    "elevator_hinge": 0.7,
+    "fin_stations": [
+      [
+        5.05,
+        29.1,
+        8.04
+      ],
+      [
+        6.5,
+        32.786,
+        4.647
+      ],
+      [
+        12.55,
+        37.28,
+        1.35
+      ]
+    ],
+    "fin_thickness": 0.1,
+    "rudder_hinge": 0.72,
+    "hinge_gap": 0.002,
+    "elevator_tab_spans": [
+      0.25,
+      0.75
+    ],
+    "elevator_tab_fraction": 0.16,
+    "fin_root_fairing": [
+      33.1,
+      0,
+      5.12,
+      3.0,
+      0.34,
+      0.22
+    ],
+    "horizontal_fairing_station": 34.8,
+    "horizontal_fairing_height": 4.5,
+    "horizontal_fairing_y": 1.0,
+    "horizontal_fairing_scale": [
+      1.4,
+      0.65,
+      0.25
+    ],
+    "tail_junction_fairing": [
+      37.65,
+      0,
+      4.25,
+      0.65,
+      0.19,
+      0.32
+    ]
+  },
+  "engines": {
+    "type": "CFM56-7B",
+    "front_station": 13.36,
+    "lateral": 4.83,
+    "centre_height": 1.42,
+    "fan_diameter": 1.55,
+    "fan_blades": 24,
+    "fan_station_offset": 0.5,
+    "fan_hub_radius": 0.2,
+    "fan_blade_thickness": 0.016,
+    "fan_blade_chord": 0.19,
+    "fan_blade_sweep_deg": 28,
+    "fan_segments": 6,
+    "radial_segments": 80,
+    "nacelle_flatten": 0.94,
+    "nacelle_sections": [
+      [
+        0,
+        0.924
+      ],
+      [
+        0.025,
+        0.987
+      ],
+      [
+        0.08,
+        1.029
+      ],
+      [
+        0.17,
+        1.0605
+      ],
+      [
+        0.4,
+        1.0867499999999999
+      ],
+      [
+        0.65,
+        1.092
+      ],
+      [
+        1.1,
+        1.07625
+      ],
+      [
+        1.5,
+        1.0605
+      ],
+      [
+        2.24,
+        0.9974999999999999
+      ],
+      [
+        2.98,
+        0.903
+      ],
+      [
+        3.572,
+        0.7875000000000001
+      ],
+      [
+        4.016,
+        0.7035000000000001
+      ],
+      [
+        4.0604,
+        0.651
+      ],
+      [
+        4.016,
+        0.5775000000000001
+      ],
+      [
+        2.832,
+        0.651
+      ],
+      [
+        0.55,
+        0.8400000000000001
+      ],
+      [
+        0.18,
+        0.8400000000000001
+      ],
+      [
+        0.05,
+        0.8505000000000001
+      ],
+      [
+        -0.015,
+        0.882
+      ]
+    ],
+    "core_length": 2.3,
+    "core_radius": 0.43,
+    "pylon_width": 0.26,
+    "pylon_stations": [
+      [
+        14.4,
+        2.3
+      ],
+      [
+        15.65,
+        2.65
+      ],
+      [
+        17.3,
+        2.5
+      ],
+      [
+        18.6,
+        2.4
+      ],
+      [
+        18.6,
+        2.15
+      ],
+      [
+        16.2,
+        2.0
+      ]
+    ],
+    "spinner_offset": 0.12,
+    "spinner_length": 0.76,
+    "blade_axial_chord": 0.16,
+    "exhaust_station_offset": 2.9,
+    "exhaust_half_length": 0.65,
+    "cowl_seams": [
+      [
+        0.22,
+        1.02
+      ],
+      [
+        1.65,
+        0.99
+      ]
+    ],
+    "cowl_seam_radius": 0.006,
+    "pylon_bevel": 0.055,
+    "drawing_front_offset": 0.2,
+    "nacelle_width_scale": 1.13
+  },
+  "gear": {
+    "nose_station": 4.09,
+    "wheelbase": 15.6,
+    "track": 5.72,
+    "nose_tyre_diameter": 0.6858,
+    "nose_tyre_width": 0.19685,
+    "nose_rim_diameter": 0.381,
+    "main_tyre_diameter": 1.1303,
+    "main_tyre_width": 0.4191,
+    "main_rim_diameter": 0.5334,
+    "nose_wheel_spacing": 0.23,
+    "main_wheel_spacing": 0.72,
+    "nose_anchor_height": 2.3,
+    "main_anchor_height": 2.1,
+    "nose_strut_radius": 0.065,
+    "main_strut_radius": 0.105,
+    "stroke_visual": 0.38,
+    "tyre_segments": 64,
+    "bolt_count": 10,
+    "bolt_radius": 0.016,
+    "tread_grooves": 4,
+    "tread_depth": 0.008,
+    "bay_nose_size": [
+      1.45,
+      0.82,
+      0.9
+    ],
+    "bay_nose_height": 1.3,
+    "bay_main_size": [
+      2.25,
+      3.1,
+      1.0
+    ],
+    "bay_main_height": 1.35,
+    "door_thickness": 0.035,
+    "anchor_forward": 0.18,
+    "brace_aft": 0.65,
+    "brace_drop": 0.12,
+    "torque_knee_forward": 0.15,
+    "torque_top_drop": 0.4,
+    "torque_lower_height": 0.15,
+    "bolt_half_depth": 0.008,
+    "nose_door_size": [
+      1.45,
+      0.035,
+      0.5
+    ],
+    "main_door_size": [
+      1.0,
+      0.035,
+      0.8
+    ],
+    "nose_door_side": 0.45,
+    "main_door_side": 0.3,
+    "door_height_drop": 0.15,
+    "door_hinge_forward": 0.5,
+    "door_hinge_raise": 0.2,
+    "nose_wheel_count": 2,
+    "main_wheel_count": 2,
+    "hose_radius": 0.012,
+    "hose_side": 0.12,
+    "upper_start_fraction": 0.48,
+    "lower_cylinder_fraction": 0.18,
+    "main_well_radius": 0.66,
+    "main_well_offset": 0.72,
+    "nose_door_height": 1.1,
+    "main_door_height": 1.65
+  },
+  "glazing": {
+    "window_pitch": 0.508,
+    "first_window_station": 5.75,
+    "candidate_count": 51,
+    "blank_indices_left": [
+      10,
+      21,
+      22,
+      23,
+      24
+    ],
+    "blank_indices_right": [
+      21,
+      22,
+      23,
+      24
+    ],
+    "window_width": 0.25,
+    "window_height": 0.37,
+    "window_height_ground": 4.17,
+    "corner_radius": 0.075,
+    "cockpit_panels": [
+      [
+        [
+          1.75,
+          3.87
+        ],
+        [
+          2.4,
+          4.2
+        ],
+        [
+          3.0,
+          4.18
+        ],
+        [
+          2.47,
+          3.76
+        ]
+      ],
+      [
+        [
+          2.5300000000000002,
+          3.76
+        ],
+        [
+          3.08,
+          4.18
+        ],
+        [
+          3.5300000000000002,
+          4.13
+        ],
+        [
+          3.5,
+          3.73
+        ]
+      ],
+      [
+        [
+          3.5700000000000003,
+          3.73
+        ],
+        [
+          3.6,
+          4.11
+        ],
+        [
+          4.08,
+          4.01
+        ],
+        [
+          4.07,
+          3.71
+        ]
+      ]
+    ]
+  },
+  "doors": {
+    "boarding_stations": [
+      4.68,
+      32.05
+    ],
+    "boarding_width": 0.86,
+    "boarding_height": 1.85,
+    "boarding_bottom": [
+      2.7,
+      3.07
+    ],
+    "overwing_stations": [
+      16.58,
+      17.63
+    ],
+    "overwing_width": 0.56,
+    "overwing_height": 1.04,
+    "overwing_bottom": 3.3,
+    "cargo_stations": [
+      8.55,
+      28.04
+    ],
+    "cargo_width": 1.25,
+    "cargo_height": 0.89,
+    "cargo_bottom": [
+      1.37,
+      1.72
+    ],
+    "frame_border": 0.023,
+    "round_radius": 0.095,
+    "handle_length": 0.16,
+    "boarding_window_size": [
+      0.22,
+      0.28
+    ],
+    "boarding_window_fraction": 0.79,
+    "exit_window_size": [
+      0.23,
+      0.3
+    ],
+    "exit_window_fraction": 0.63
+  },
+  "details": {
+    "pitot_stations": [
+      2.8,
+      3.25
+    ],
+    "pitot_height": 3.76,
+    "pitot_length": 0.35,
+    "pitot_radius": 0.012,
+    "antenna_stations": [
+      8.1,
+      23.2,
+      28.4
+    ],
+    "antenna_length": 0.33,
+    "antenna_height": 0.08,
+    "antenna_thickness": 0.035,
+    "light_radius": 0.045,
+    "beacon_radius": 0.075,
+    "drain_stations": [
+      11.1,
+      30.2
+    ],
+    "drain_length": 0.23,
+    "drain_radius": 0.016,
+    "logo_station": 9.2,
+    "logo_height": 3.25,
+    "logo_size": 0.7,
+    "panel_line_width": 0.0015,
+    "rivet_radius": 0.0018,
+    "seal_radius": 0.009,
+    "seal_offset": 0.017,
+    "handle_offset": 0.031,
+    "handle_radius": 0.018,
+    "pitot_offset": 0.02,
+    "pitot_spread": 0.06,
+    "drain_side": 0.65,
+    "drain_inset": 0.12,
+    "drain_aft": 0.08,
+    "navigation_tip_inset": 0.08,
+    "navigation_chord_fraction": 0.1,
+    "landing_light_span": 2.2,
+    "landing_light_chord_fraction": 0.03,
+    "landing_light_scale": [
+      0.06,
+      0.1,
+      0.06
+    ],
+    "beacon_stations": [
+      12,
+      18
+    ],
+    "logo_depth": 0.012,
+    "tail_logo_heights": [
+      8.0,
+      10.2
+    ],
+    "tail_logo_chords": [
+      0.18,
+      0.62
+    ],
+    "tail_logo_grid": 20,
+    "radome_station": 2.25,
+    "radome_seam_radius": 0.008,
+    "apu_station": 37.74,
+    "apu_end": 38.04,
+    "apu_height": 3.91,
+    "apu_outer_radius": 0.19,
+    "apu_inner_radius": 0.145,
+    "tail_light_station": 37.78,
+    "tail_light_height": 4.18
+  },
+  "materials": {
+    "paint": [
+      0.91,
+      0.93,
+      0.94,
+      1
+    ],
+    "navy": [
+      0.025,
+      0.065,
+      0.11,
+      1
+    ],
+    "copper": [
+      0.12,
+      0.23,
+      0.32,
+      1
+    ],
+    "glass": [
+      0.025,
+      0.075,
+      0.11,
+      1
+    ],
+    "rubber": [
+      0.018,
+      0.021,
+      0.025,
+      1
+    ],
+    "alloy": [
+      0.48,
+      0.53,
+      0.59,
+      1
+    ],
+    "dark_alloy": [
+      0.12,
+      0.15,
+      0.18,
+      1
+    ],
+    "paint_roughness": 0.42,
+    "glass_roughness": 0.13,
+    "rubber_roughness": 0.78,
+    "metal_roughness": 0.4,
+    "panel_bump_strength": 0.18,
+    "panel_bump_distance": 0.002,
+    "texture_width": 2048,
+    "texture_height": 1024,
+    "logo_texture_size": 1024
+  },
+  "render": {
+    "engine": "CYCLES",
+    "samples": 16,
+    "width": 1200,
+    "height": 900,
+    "stage_width": 640,
+    "stage_height": 480,
+    "threads": 8,
+    "world_strength": 0.45,
+    "ground_colour": [
+      0.15,
+      0.19,
+      0.23,
+      1
+    ],
+    "camera_focal_length": 52,
+    "ortho_margin": 1.13,
+    "views": {
+      "front_three_quarter": [
+        47,
+        -58,
+        28
+      ],
+      "rear_three_quarter": [
+        -48,
+        54,
+        25
+      ],
+      "gear_detail": [
+        5,
+        -15,
+        3
+      ]
+    },
+    "lights": [
+      [
+        [
+          5,
+          -18,
+          33
+        ],
+        4200,
+        22
+      ],
+      [
+        [
+          5,
+          24,
+          20
+        ],
+        3200,
+        18
+      ],
+      [
+        [
+          -25,
+          5,
+          24
+        ],
+        4800,
+        14
+      ]
+    ],
+    "ground_offset": 0.003,
+    "camera_clip_end": 5000,
+    "ground_size": 4000,
+    "closeups": {
+      "nose_cockpit": {
+        "station": 2.6,
+        "y": 0,
+        "z": 3.8,
+        "offset": [
+          7,
+          10,
+          3
+        ],
+        "scale": 7
+      },
+      "windows_doors": {
+        "station": 17.1,
+        "y": 1.8,
+        "z": 3.9,
+        "offset": [
+          1,
+          10,
+          1
+        ],
+        "scale": 5
+      },
+      "wing_controls": {
+        "station": 20,
+        "y": 8,
+        "z": 3,
+        "offset": [
+          -5,
+          9,
+          14
+        ],
+        "scale": 16
+      },
+      "engine": {
+        "station": 14.6,
+        "y": 4.83,
+        "z": 1.55,
+        "offset": [
+          7,
+          7,
+          2
+        ],
+        "scale": 5.2
+      },
+      "nose_gear": {
+        "station": 4.09,
+        "y": 0,
+        "z": 0.9,
+        "offset": [
+          -3,
+          4,
+          0.25
+        ],
+        "scale": 2.6
+      },
+      "main_gear": {
+        "station": 19.69,
+        "y": 2.86,
+        "z": 1.2,
+        "offset": [
+          -4,
+          4,
+          0.45
+        ],
+        "scale": 4.1
+      },
+      "tail": {
+        "station": 35,
+        "y": 0,
+        "z": 7,
+        "offset": [
+          -10,
+          14,
+          4
+        ],
+        "scale": 15
+      },
+      "wing_root": {
+        "station": 18,
+        "y": 1.8,
+        "z": 2.5,
+        "offset": [
+          3,
+          9,
+          4
+        ],
+        "scale": 10
+      }
+    },
+    "closeup_distance": 100
+  },
+  "quality": {
+    "triangle_budget": 300000,
+    "dimension_tolerance": 0.01,
+    "merge_epsilon": 1e-06,
+    "bevel_width": 0.012,
+    "bevel_segments": 2,
+    "section_interp_steps": 4
+  },
+  "sources": [
+    {
+      "id": "Boeing-D6-58325-7-C",
+      "url": "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/737NG_REV_C.pdf",
+      "pages": "2-13 (PDF34), 2-18 (PDF39), 7-5 (PDF200), 9-48 (PDF309)",
+      "used_for": [
+        "overall dimensions",
+        "fuselage width",
+        "tail span",
+        "engine position",
+        "gear track/wheelbase/nose station",
+        "tyre and rim sizes",
+        "clearance ranges"
+      ]
+    },
+    {
+      "id": "Qantas-737",
+      "url": "https://www.qantas.com/en-fr/onboard/fleet/737",
+      "used_for": [
+        "wing area124.6"
+      ]
+    },
+    {
+      "id": "Wolfram-model",
+      "url": "https://reference.wolfram.com/system-modeler/libraries/Aircraft/Aircraft.Physical.FixedWing.Boeing737800.html",
+      "used_for": [
+        "secondary modeling crosscheck sweep25deg dihedral6deg; not manufacturer loft data"
+      ]
+    },
+    {
+      "id": "CFM-SB",
+      "url": "https://downloads.regulations.gov/FAA-2017-0313-0019/attachment_2.pdf",
+      "used_for": [
+        "24 fan blades"
+      ]
+    }
+  ],
+  "assumptions": {
+    "measured_outline": [
+      "fuselage stations",
+      "tail planform",
+      "wing chord distribution",
+      "engine cowl and pylon sections"
+    ],
+    "estimated": [
+      "CG coordinates",
+      "fuselage vertical section",
+      "NACA surrogate and twist",
+      "window counts/blank positions",
+      "door stations except drawing estimates",
+      "control surface boundaries",
+      "hinge axes",
+      "engine duct details and fan shape",
+      "bay shape",
+      "antennas and pitot placement",
+      "panel/rivet layout",
+      "fictional livery"
+    ],
+    "configuration": "neutral controls, compressed static gear, no winglets; no registration-specific cabin layout",
+    "drawing_calibration": "Nominal stance fitted to PDF34 contours; crown 5.23m and wing-tip stance differ from PDF39 clearance ranges. This is a drawing-matched visual reconstruction, not a simultaneously validated clearance model."
+  }
+}

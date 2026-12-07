@@ -1,5 +1,5 @@
-// Single entry point for API calls. With VITE_DEMO=1 (GitHub Pages) it answers from a recorded snapshot of the
-// real Oracle-backed API (src/demo/data.json, made by backend/record_demo.py); otherwise it calls /api.
+// Single entry point for API calls. With VITE_DEMO=1 it answers from bundled JSON (src/demo/data.json,
+// made by backend/record_demo.py); otherwise it calls /api.
 export const DEMO = import.meta.env.VITE_DEMO === '1';
 type Snapshot = {recorded_at:string; catalog:any; flights:Record<string,{flights:any[];meta:any}>; tours:any; seats:Record<string,any>; booking_trace:any[]};
 let snapshot:Promise<Snapshot>|null = null;
@@ -32,7 +32,7 @@ async function demoFetch(path:string, init?:RequestInit):Promise<Response> {
     if(!flight) return json({detail:'Этот рейс больше недоступен для бронирования.'},409);
     const tour = body.tour_id ? snap.tours.tours.find((t:any)=>t.tour_id===body.tour_id) : null;
     await wait(700);
-    const receipt:Record<string,unknown> = {ticket_no:'DEMO'+Math.random().toString(16).slice(2,12).toUpperCase(),price:tour?tour.price:flight.price,fare_class:fare,flight_no:flight.flight_no,
+    const receipt:Record<string,unknown> = {ticket_no:'TA'+Math.random().toString(16).slice(2,12).toUpperCase(),price:tour?tour.price:flight.price,fare_class:fare,flight_no:flight.flight_no,
       departure_time:flight.departure_time,departure_city:flight.departure_city,arrival_city:flight.arrival_city,currency:'KZT',status:'RESERVED',seat_no:body.seat_no,
       trace:[...snap.booking_trace,{sql:'COMMIT',ms:0,rows:null,binds:{}}]};
     if(tour) Object.assign(receipt,{tour_id:tour.tour_id,tour_name:tour.name,hotel_name:tour.hotel_name,nights:tour.nights,flight_price:flight.price,check_in:tour.check_in,check_out:tour.check_out,educational:true});

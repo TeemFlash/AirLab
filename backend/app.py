@@ -304,7 +304,7 @@ def create_booking(conn, data: Booking, session_hash: str, commit=True):
             if passenger:
                 c.execute('''SELECT COUNT(*) FROM BARRY.AL_WEB_REQUESTS r JOIN BARRY.A9_TICKETS t ON t.ticket_id=r.ticket_id WHERE r.session_hash=:session_hash AND t.passenger_id=:pid''', session_hash=session_hash,pid=passenger[0])
                 if not c.fetchone()[0] or passenger[1]!=data.full_name or passenger[2].date()!=data.birth_date:
-                    raise HTTPException(409, 'Email уже зарегистрирован. В учебной версии используйте новый адрес или ту же сессию и данные пассажира.')
+                    raise HTTPException(409, 'Email уже зарегистрирован. Используйте новый адрес или ту же сессию и данные пассажира.')
                 pid = passenger[0]
             else:
                 c.execute('SELECT BARRY.AL_WEB_PASSENGER_SEQ.NEXTVAL FROM DUAL');pid=c.fetchone()[0]

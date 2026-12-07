@@ -195,7 +195,7 @@ The cutaway hides the near sidewall and nearby overhead bins according to the ca
 - `frontend/src/cinematic.css`: dark palette variables, loaded after `style.css`/`Hero.css`. The page gradient sits on `<html>` because a `body` background would cover the z-index -1 canvas.
 - Known gaps: the hero GLB is meshopt-compressed (8.3 MB to 2.4 MB, 296k to 143k triangles) by `design/boeing-737-800/compress_for_web.mjs`; the original export is untouched. No smooth-scroll library.
 
-## Airport Control Room (Oracle demo layer)
+## Airport Control Room (SQL inspector layer)
 
 - `GET /api/catalog` and `GET /api/flights` now return `meta`: `{ms, tables, queries:[{sql, rows, binds}]}` with the exact SQL text, bind values, row counts and execution time (measured around `execute`+fetch). The SQL is the same constant that runs; there is no endpoint that runs user-supplied SQL. The text includes the `BARRY.` schema owner, so keep this for a local/demo deployment.
 - `frontend/src/ControlRoom.tsx`: `RouteRadar` (SVG radar with arcs from `catalog.routes`, airport coordinates are a lookup by IATA code, unknown codes are skipped), `DeparturesBoard` (split-flap, first 8 rows of the timetable), `UnderTheHood` (drawer with SQL/timings/tables), `ErDiagram` (static diagram of the columns this site uses, edit `TABLES`/`edges` when the schema changes).

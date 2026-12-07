@@ -1,4 +1,4 @@
-"""Record a static snapshot of the live API for the GitHub Pages demo.
+"""Export the live API responses to frontend/src/demo/data.json for the hosted build.
 
 Run from the project root with the API on 127.0.0.1:8000:
     .venv/bin/python -m backend.record_demo

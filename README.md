@@ -2,8 +2,7 @@
 
 A web front end and API for an **Oracle airport database (AirLab)**. Customers search flights, pick a seat in a 3D cabin and book. The site also shows what the database is doing: every widget can reveal the exact SQL, bind values, row counts and timings that Oracle executed, and a booking is replayed as a step-by-step transaction.
 
-**Live demo (static):** https://teemflash.github.io/AirLab/
-The demo runs from a snapshot of the real API's responses and one real booking transaction that was rolled back. The Oracle server is not reachable from GitHub Pages, so bookings in the demo are simulated. See [Demo vs. full version](#demo-vs-full-version).
+**Live site:** https://teemflash.github.io/AirLab/
 
 ![Hero with the 3D Boeing 737-800](docs/screenshots/01-hero.jpg)
 
@@ -57,7 +56,6 @@ erDiagram
 flowchart LR
   B[Browser<br/>React + Three.js] -- /api --> F[FastAPI<br/>Pydantic validation]
   F -- python-oracledb pool 1-5 --> O[(Oracle AirLab)]
-  B -. static demo .-> S[(recorded snapshot<br/>frontend/src/demo/data.json)]
 ```
 
 | Layer | Tech |
@@ -79,7 +77,7 @@ flowchart LR
 | `POST /api/bookings` | The booking transaction; requires CSRF header; returns the receipt and the statement `trace` |
 | `POST /api/subscriptions` | Email subscription with explicit consent |
 
-The `meta` and `trace` blocks come from the same SQL that runs. No endpoint executes user-supplied SQL. Personal bind values (name, email, city, birth date) are masked as `•••` in traces. The SQL text includes the schema owner `BARRY.`, so keep the "Under the hood" feature to local or demo deployments.
+The `meta` and `trace` blocks come from the same SQL that runs. No endpoint executes user-supplied SQL. Personal bind values (name, email, city, birth date) are masked as `•••` in traces. The SQL text includes the schema owner `BARRY.`, so hide the "Under the hood" feature in a public production deployment.
 
 ## Run it locally
 
@@ -108,26 +106,27 @@ For a production-style run, `npm run build` creates `frontend/dist`; the API ser
 - `tests/*.mjs` are Playwright scripts written for the earlier design; their selectors and the hard-coded browser paths are **not** updated for the current layout and may fail.
 - The checks that were run for the current version: `tsc --noEmit` and `vite build` pass; manual and headless-Chrome screenshots at 1440 px and 390 px width.
 
-## Demo vs. full version
-
-| | Full version | GitHub Pages demo |
-|---|---|---|
-| Data | Live Oracle queries | Snapshot of the API responses ([frontend/src/demo/data.json](frontend/src/demo/data.json)) |
-| Flights, seats, tours, SQL text | Live | Recorded on 2026-12-07 |
-| Booking | Writes to Oracle | Simulated in the browser |
-| Transaction view | Statements of the real booking | The 13 statements of one real booking, recorded and rolled back, plus an appended `COMMIT` step whose time is not measured (shown as 0 ms) |
-
-The snapshot is created by [backend/record_demo.py](backend/record_demo.py). It runs `create_booking(commit=False)` and rolls back, so nothing is written. Pages is deployed by [.github/workflows/pages.yml](.github/workflows/pages.yml) with `VITE_DEMO=1`.
-
 ## Repository layout
 
 ```
-backend/      FastAPI app, seat logic, SQL setup scripts, pytest tests, demo recorder
+backend/      FastAPI app, seat logic, SQL setup scripts, pytest tests
 frontend/     React + Vite app (src/ControlRoom.tsx, HeroPlane.tsx, SeatPicker.tsx, Aircraft3D.tsx, api.ts)
 design/       Parametric Boeing 737-800 (Blender script, specs, verification) and seat concepts
 docs/         ARCHITECTURE.md, QA.md, ASSETS.md (Russian), screenshots
 tests/        Playwright scripts (see Tests)
 ```
+
+## What I Learned Building the Oracle Database
+
+- **Schema design.** I extended an existing airport schema (`A9_AIRPORTS`, `A9_FLIGHTS`, `A9_AIRCRAFT`, `A9_PASSENGERS`, `A9_TICKETS`) with web-specific tables (fares, tours, tour bookings, subscriptions, request log). I kept each fact in one table (a fare is not a column of a flight) and linked tables by keys instead of copying data, which is the practical meaning of normalization to me.
+- **Constraints as the last line of defence.** Primary and foreign keys, `NOT NULL`, `CHECK` (fare class, price > 0, nights 1-30, lower-cased trimmed e-mail) and a **function-based unique index** that allows only one active ticket per flight and seat. The application checks seats too, but the index is what makes a double booking impossible under concurrency.
+- **Queries.** Multi-table `JOIN`s, `GROUP BY` with `COUNT`/`MIN` for the route catalog, an optional-filter pattern `(:x IS NULL OR col = :x)`, and reading the same data both for the page and for the "Under the hood" SQL view.
+- **Sequences.** `CREATE SEQUENCE` for passenger and ticket ids, including starting them above the existing maximum so they do not collide with seed data.
+- **Transactions and concurrency.** One booking is one transaction: lock the flight row with `SELECT … FOR UPDATE WAIT 5`, count the taken seats, insert passenger and ticket, then `COMMIT`; any error ends in `ROLLBACK`. I learned why the lock has to come before the seat check, and why `WAIT 5` is better than waiting forever.
+- **Data integrity beyond the database.** An idempotency table (`AL_WEB_REQUESTS` with a payload hash) makes a retried request return the original ticket. A different payload under the same request id is rejected.
+- **Connecting Oracle to the frontend.** FastAPI with a `python-oracledb` connection pool, bind variables for every user value, Pydantic validation, a signed session cookie plus a CSRF token, and JSON responses that React renders. I also learned to separate the database owner from the application user (least privilege).
+- **Reading what the database does.** Wrapping the cursor to record each statement, its time and its row count taught me more about execution than the plain result sets did.
+- **Not covered.** I did not use views, triggers or PL/SQL packages in this project; the rules live in constraints, the unique index and application code. They are the next things I would add, for example a trigger-maintained audit log.
 
 ## Security notes
 

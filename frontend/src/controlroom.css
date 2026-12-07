@@ -100,4 +100,3 @@
 .kind-lock .trace-kind { background: var(--amber); color: #000; } .kind-insert .trace-kind { background: var(--accent); color: #000; } .kind-commit .trace-kind { background: #fff; color: #000; } .kind-sequence .trace-kind { background: #26262a; color: var(--amber); }
 .success-icon { background: var(--accent) !important; color: #000 !important; border-radius: 8px !important; box-shadow: none !important; }
 
-/* static-demo notice (GitHub Pages build) */

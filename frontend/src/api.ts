@@ -4,7 +4,6 @@ export const DEMO = import.meta.env.VITE_DEMO === '1';
 type Snapshot = {recorded_at:string; catalog:any; flights:Record<string,{flights:any[];meta:any}>; tours:any; seats:Record<string,any>; booking_trace:any[]};
 let snapshot:Promise<Snapshot>|null = null;
 const loadSnapshot = () => snapshot ??= import('./demo/data.json').then(m=>m.default as unknown as Snapshot);
-export const demoRecordedAt = async () => (await loadSnapshot()).recorded_at;
 const json = (data:unknown,status=200) => new Response(JSON.stringify(data),{status,headers:{'Content-Type':'application/json'}});
 const wait = (ms:number) => new Promise(r=>setTimeout(r,ms));
 

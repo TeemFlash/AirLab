@@ -115,7 +115,7 @@ For a production-style run, `npm run build` creates `frontend/dist`; the API ser
 | | Full version | GitHub Pages demo |
 |---|---|---|
 | Data | Live Oracle queries | Snapshot of the API responses ([frontend/src/demo/data.json](frontend/src/demo/data.json)) |
-| Flights, seats, tours, SQL text | Live | Recorded, with the date shown in the banner |
+| Flights, seats, tours, SQL text | Live | Recorded on 2026-12-07 |
 | Booking | Writes to Oracle | Simulated in the browser |
 | Transaction view | Statements of the real booking | The 13 statements of one real booking, recorded and rolled back, plus an appended `COMMIT` step whose time is not measured (shown as 0 ms) |
 

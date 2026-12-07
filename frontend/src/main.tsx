@@ -14,7 +14,7 @@ import {RouteRadar, DeparturesBoard, UnderTheHood, ErDiagram, BookingTrace, trac
 import './cinematic.css';
 import './controlroom.css';
 import {destinationInfo} from './destinations';
-import {apiFetch, DEMO, demoRecordedAt} from './api';
+import {apiFetch} from './api';
 import {asset} from './base';
 const HeroPlane = lazy(()=>import('./HeroPlane'));
 
@@ -42,8 +42,6 @@ function Brand({lang}:{lang:Language}) {
 function App() {
   const reduce = useReducedMotion();
   const [catalogMeta,setCatalogMeta] = useState<QueryMeta|null>(null), [flightsMeta,setFlightsMeta] = useState<QueryMeta|null>(null), [hood,setHood] = useState(false), [activeRoute,setActiveRoute] = useState<string|null>(null);
-  const [demoDate,setDemoDate] = useState('');
-  useEffect(()=>{if(DEMO)demoRecordedAt().then(d=>setDemoDate(d.slice(0,10)));},[]);
   const [plane3d,setPlane3d] = useState<'loading'|'ready'|'failed'>('loading');
   const planeReady = useCallback(()=>setPlane3d('ready'),[]), planeFail = useCallback(()=>setPlane3d('failed'),[]);
   const [lang,setLang] = useState<Language>(()=>stored('airlab_language')==='ru'?'ru':'en');
@@ -228,7 +226,6 @@ function App() {
   return <MotionConfig reducedMotion="user">
     <a href="#search" className="skip">{t('skip')}</a>
     {!showDetail&&plane3d!=="failed"&&<Suspense fallback={null}><HeroPlane onReady={planeReady} onFail={planeFail}/></Suspense>}
-    {DEMO&&<div className="demo-bar" role="note">{lang==='ru'?`Статичная демо-версия: данные записаны из Oracle ${demoDate}; бронирования имитируются. Код: GitHub.`:`Static demo: data recorded from Oracle on ${demoDate}; bookings are simulated.`}</div>}
     <Preloader ready={plane3d!=="loading"} label={t('loading')}/><Cursor/>
     <header className="site-header glass"><Brand lang={lang}/><nav aria-label={t('navigation')}>{tabs.map(id=><button key={id} onClick={()=>navigate(id)}>{t(id)}</button>)}</nav>
       <div className="header-actions">

@@ -101,4 +101,3 @@
 .success-icon { background: var(--accent) !important; color: #000 !important; border-radius: 8px !important; box-shadow: none !important; }
 
 /* static-demo notice (GitHub Pages build) */
-.demo-bar { position: relative; z-index: 30; padding: 8px 16px; text-align: center; background: var(--accent); color: #000; font: 600 12px var(--mono); letter-spacing: .02em; }

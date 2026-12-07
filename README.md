@@ -148,4 +148,6 @@ tests/        Playwright scripts (see Tests)
 
 ## Credits and licences
 
+The original code in this repository is released under the [MIT License](LICENSE). Third-party photos and 3D models keep their own licences, listed below; the MIT licence does not cover them.
+
 Photos, 3D models and their licences are listed on the in-app credits page ([frontend/credits.html](frontend/credits.html)) and in [docs/ASSETS.md](docs/ASSETS.md). The A321 and E190 models come from FlightAirMap / FlightGear (GPL-2.0, sources included in `frontend/public/models`); the A320 and B738 models are credited there too. The hero 737-800 was built for this project from published Boeing dimensions ([design/boeing-737-800/ASSUMPTIONS.md](design/boeing-737-800/ASSUMPTIONS.md)).

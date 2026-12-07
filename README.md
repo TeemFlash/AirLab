@@ -5,8 +5,6 @@ A web front end and API for an **Oracle airport database (AirLab)**. Customers s
 **Live demo (static):** https://teemflash.github.io/AirLab/
 The demo runs from a snapshot of the real API's responses and one real booking transaction that was rolled back. The Oracle server is not reachable from GitHub Pages, so bookings in the demo are simulated. See [Demo vs. full version](#demo-vs-full-version).
 
-*Кратко по-русски: учебный проект «Аэропорт» на Oracle. Сайт ищет рейсы, показывает места в 3D-салоне и оформляет бронь. Кнопка «Under the hood» показывает реальные SQL-запросы, время выполнения и таблицы, а после брони - пошаговую транзакцию (блокировка рейса, sequence, INSERT, COMMIT). Демо на GitHub Pages работает на записанных данных.*
-
 ![Hero with the 3D Boeing 737-800](docs/screenshots/01-hero.jpg)
 
 ## What to look at
